@@ -1,0 +1,16 @@
+{
+  "attempts": [
+    {
+      "initial_width_m": 0.24,
+      "width_m": 0.24,
+      "downstream_available_m": 0.15518110829195575,
+      "restart": null
+    }
+  ],
+  "criteria": {
+    "ratio": 2.5,
+    "slope": 0.0075,
+    "curve": 0.015,
+    "prune": 0.0
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "nodes": 440,
+  "x_min_m": 0.0,
+  "x_max_m": 0.04,
+  "width_m": 0.04,
+  "peak_x_m": 0.014070626283720912,
+  "peak_hrr_W_m3": 7919926062.674759,
+  "peak_node": 220,
+  "speed_m_s": 1.260767403221234,
+  "T_inlet_K": 300.0,
+  "T_outlet_K": 2010.613356023876,
+  "min_spacing_m": 4.88281249998862e-07,
+  "max_spacing_m": 0.008,
+  "min_concentration": -3.3056472728414646e-21,
+  "checks": {
+    "source_directions": {
+      "max_absolute": 6.644684802381562e-14,
+      "max_error_over_tolerance": 5.339494956409669e-06
+    },
+    "source_pairs": {
+      "max_absolute": 1.509903313490213e-14,
+      "max_error_over_tolerance": 4.046797833708827e-06
+    },
+    "O_directions": {
+      "max_absolute": 7.016609515630989e-14,
+      "max_error_over_tolerance": 1.8876258077164815e-06
+    },
+    "O_pairs": {
+      "max_absolute": 2.1316282072803006e-14,
+      "max_error_over_tolerance": 1.3985032694544287e-06
+    },
+    "H_directions": {
+      "max_absolute": 1.0302869668521453e-13,
+      "max_error_over_tolerance": 1.96171318284197e-06
+    },
+    "H_pairs": {
+      "max_absolute": 3.164135620181696e-14,
+      "max_error_over_tolerance": 1.4181101227622461e-06
+    },
+    "N_directions": {
+      "max_absolute": 0.0,
+      "max_error_over_tolerance": 0.0
+    },
+    "N_pairs": {
+      "max_absolute": 0.0,
+      "max_error_over_tolerance": 0.0
+    },
+    "mass_directions": {
+      "max_absolute": 1.2221335055073723e-12,
+      "max_error_over_tolerance": 1.8808549479422253e-06
+    },
+    "mass_pairs": {
+      "max_absolute": 3.532684551805886e-13,
+      "max_error_over_tolerance": 1.2761495411041414e-06
+    },
+    "mass_action_max_absolute": 2.984279490192421e-13,
+    "mass_action_max_error_over_tolerance": 0.00010783389088623994,
+    "polynomial_max_absolute": 6.128153540174708e-13,
+    "polynomial_max_error_over_tolerance": 4.30011656817363e-05
+  },
+  "phi": 0.7,
+  "case": "main",
+  "solve": {
+    "restored": "C:\\Users\\user\\Documents\\tree\\AI_for_research_2026\\koi-structure\\reports\\qss_phi07_control\\flames.yaml",
+    "name": "fine",
+    "criteria": {
+      "ratio": 2.5,
+      "slope": 0.015,
+      "curve": 0.03,
+      "prune": 0.0
+    }
+  },
+  "polynomial_degrees": {
+    "O": 3,
+    "OH": 3,
+    "HO2": 2
+  },
+  "root_status_counts": {
+    "O": {
+      "weak_sensitivity": 13,
+      "ok": 427
+    },
+    "OH": {
+      "weak_sensitivity": 6,
+      "ok": 434
+    },
+    "HO2": {
+      "ok": 436,
+      "weak_sensitivity": 4
+    }
+  },
+  "negative_nodes_by_species": {
+    "N2": 0,
+    "H": 0,
+    "O": 0,
+    "OH": 2,
+    "HO2": 0,
+    "H2": 0,
+    "H2O": 2,
+    "H2O2": 3,
+    "O2": 0
+  },
+  "temperature_decreasing_intervals": 0,
+  "pressure_Pa": 101325.00000000003,
+  "actual_X_inlet": [
+    0.6103896103896104,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.22727272727272718,
+    0.0,
+    0.0,
+    0.16233766233766228
+  ],
+  "zone_edges_xi_m": {
+    "0.05": [
+      -0.00014786676018003816,
+      0.0007904016888290392
+    ],
+    "0.1": [
+      -0.00013827004286608193,
+      0.0005131754869910712
+    ],
+    "0.2": [
+      -0.00012628561996215135,
+      0.0003215536504346106
+    ]
+  },
+  "other_nodes_above_threshold": {
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0
+  }
+}

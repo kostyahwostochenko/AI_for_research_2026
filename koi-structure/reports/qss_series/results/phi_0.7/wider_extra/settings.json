@@ -1,0 +1,141 @@
+{
+  "nodes": 1694,
+  "x_min_m": 0.0,
+  "x_max_m": 0.64,
+  "width_m": 0.64,
+  "peak_x_m": 0.22406960902752662,
+  "peak_hrr_W_m3": 8019988331.835051,
+  "peak_node": 800,
+  "speed_m_s": 1.269247129388665,
+  "T_inlet_K": 300.0,
+  "T_outlet_K": 2019.286097328333,
+  "min_spacing_m": 1.2207031238609112e-07,
+  "max_spacing_m": 0.128,
+  "min_concentration": -7.58925572017963e-19,
+  "checks": {
+    "source_directions": {
+      "max_absolute": 6.639133687258436e-14,
+      "max_error_over_tolerance": 6.710943093650054e-06
+    },
+    "source_pairs": {
+      "max_absolute": 2.4868995751603507e-14,
+      "max_error_over_tolerance": 5.224849040331364e-06
+    },
+    "O_directions": {
+      "max_absolute": 8.881784197001252e-14,
+      "max_error_over_tolerance": 2.5322074684569604e-06
+    },
+    "O_pairs": {
+      "max_absolute": 2.842170943040401e-14,
+      "max_error_over_tolerance": 1.4440433062318196e-06
+    },
+    "H_directions": {
+      "max_absolute": 1.1368683772161603e-13,
+      "max_error_over_tolerance": 3.036210422928876e-06
+    },
+    "H_pairs": {
+      "max_absolute": 4.729550084903167e-14,
+      "max_error_over_tolerance": 1.558744219658914e-06
+    },
+    "N_directions": {
+      "max_absolute": 0.0,
+      "max_error_over_tolerance": 0.0
+    },
+    "N_pairs": {
+      "max_absolute": 0.0,
+      "max_error_over_tolerance": 0.0
+    },
+    "mass_directions": {
+      "max_absolute": 1.4779288903810084e-12,
+      "max_error_over_tolerance": 2.485401560024171e-06
+    },
+    "mass_pairs": {
+      "max_absolute": 5.425889632206406e-13,
+      "max_error_over_tolerance": 1.4195908335456006e-06
+    },
+    "mass_action_max_absolute": 3.268496584496461e-13,
+    "mass_action_max_error_over_tolerance": 0.00010939731761105516,
+    "polynomial_max_absolute": 7.158162951270697e-13,
+    "polynomial_max_error_over_tolerance": 6.48445825779577e-05
+  },
+  "phi": 0.7,
+  "case": "wider_extra",
+  "solve": {
+    "attempts": [
+      {
+        "initial_width_m": 0.64,
+        "width_m": 0.64,
+        "downstream_available_m": 0.4151428784431731,
+        "restart": "C:\\Users\\user\\Documents\\tree\\AI_for_research_2026\\koi-structure\\reports\\qss_series\\results\\phi_0.7\\wider_tight"
+      }
+    ],
+    "criteria": {
+      "ratio": 2.5,
+      "slope": 0.00375,
+      "curve": 0.0075,
+      "prune": 0.0
+    }
+  },
+  "polynomial_degrees": {
+    "O": 3,
+    "OH": 3,
+    "HO2": 2
+  },
+  "root_status_counts": {
+    "O": {
+      "weak_sensitivity": 38,
+      "ok": 1656
+    },
+    "OH": {
+      "weak_sensitivity": 27,
+      "ok": 1667
+    },
+    "HO2": {
+      "ok": 1669,
+      "weak_sensitivity": 25
+    }
+  },
+  "negative_nodes_by_species": {
+    "N2": 0,
+    "H": 0,
+    "O": 0,
+    "OH": 0,
+    "HO2": 1,
+    "H2": 0,
+    "H2O": 0,
+    "H2O2": 0,
+    "O2": 0
+  },
+  "temperature_decreasing_intervals": 0,
+  "pressure_Pa": 101325.00000000003,
+  "actual_X_inlet": [
+    0.6103896103896104,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.22727272727272718,
+    0.0,
+    0.0,
+    0.16233766233766228
+  ],
+  "zone_edges_xi_m": {
+    "0.05": [
+      -0.00014656757376971596,
+      0.0007875117803029654
+    ],
+    "0.1": [
+      -0.00013709382233861997,
+      0.0005106807762231067
+    ],
+    "0.2": [
+      -0.00012527833711076448,
+      0.0003197718855044029
+    ]
+  },
+  "other_nodes_above_threshold": {
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0
+  }
+}

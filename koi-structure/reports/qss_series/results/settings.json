@@ -1,0 +1,1063 @@
+{
+  "phi": [
+    0.5,
+    0.7,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "checks_phi": [
+    0.5,
+    0.7,
+    1.5,
+    2.0,
+    2.5,
+    3.0
+  ],
+  "checks": {
+    "0.5/tight": {
+      "speed_fraction": 0.017835681439756446,
+      "outlet_temperature_delta_K": 6.695437485121147,
+      "edge_delta_m": [
+        2.1964676622166683e-06,
+        -1.7908026292309765e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 9.55201633364436,
+          "max_over_reference_scale": 0.007168403670166311
+        },
+        "hrr_W_m3": {
+          "max_absolute": 53860573.24780083,
+          "max_over_reference_scale": 0.02889004743406885
+        },
+        "O": {
+          "max_absolute": 5.101959312160421e-07,
+          "max_over_reference_scale": 0.01894466674108533
+        },
+        "OH": {
+          "max_absolute": 6.084484068603674e-07,
+          "max_over_reference_scale": 0.018430815124583996
+        },
+        "HO2": {
+          "max_absolute": 8.242264109020087e-08,
+          "max_over_reference_scale": 0.023397025980839797
+        }
+      }
+    },
+    "0.5/wide": {
+      "speed_fraction": 7.369476140439701e-10,
+      "outlet_temperature_delta_K": 0.008537249346090903,
+      "edge_delta_m": [
+        6.586072832936996e-14,
+        -4.505597284154561e-14
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 0.02305559059254847,
+          "max_over_reference_scale": 1.7302292463566224e-05
+        },
+        "hrr_W_m3": {
+          "max_absolute": 2861.033094505321,
+          "max_over_reference_scale": 1.5346175658105235e-06
+        },
+        "O": {
+          "max_absolute": 1.8960257963468305e-09,
+          "max_over_reference_scale": 7.040349529773398e-05
+        },
+        "OH": {
+          "max_absolute": 3.2579195737426814e-08,
+          "max_over_reference_scale": 0.0009868727188268374
+        },
+        "HO2": {
+          "max_absolute": 1.3920183906902934e-11,
+          "max_over_reference_scale": 3.9514737724971655e-06
+        }
+      }
+    },
+    "0.5/wider_tight": {
+      "speed_fraction": 0.012109057409993795,
+      "outlet_temperature_delta_K": 5.065708221592104,
+      "edge_delta_m": [
+        1.6806022990852238e-06,
+        -1.4621088139977773e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 7.2584715440673335,
+          "max_over_reference_scale": 0.005447190649478137
+        },
+        "hrr_W_m3": {
+          "max_absolute": 37759947.62533927,
+          "max_over_reference_scale": 0.020253900250654103
+        },
+        "O": {
+          "max_absolute": 3.613113001052296e-07,
+          "max_over_reference_scale": 0.013416261776073175
+        },
+        "OH": {
+          "max_absolute": 4.4054300259010603e-07,
+          "max_over_reference_scale": 0.013344708513684593
+        },
+        "HO2": {
+          "max_absolute": 6.395746872644915e-08,
+          "max_over_reference_scale": 0.018155382279292025
+        }
+      }
+    },
+    "0.5/wider_extra": {
+      "speed_fraction": 0.025149778800356293,
+      "outlet_temperature_delta_K": 9.565408080369025,
+      "edge_delta_m": [
+        3.11469391191374e-06,
+        -2.587461531094017e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 13.583772734807894,
+          "max_over_reference_scale": 0.01019407452057309
+        },
+        "hrr_W_m3": {
+          "max_absolute": 76229897.38120341,
+          "max_over_reference_scale": 0.040888635572163885
+        },
+        "O": {
+          "max_absolute": 7.199404584927399e-07,
+          "max_over_reference_scale": 0.026732929890406546
+        },
+        "OH": {
+          "max_absolute": 8.623154392611911e-07,
+          "max_over_reference_scale": 0.02612082842341104
+        },
+        "HO2": {
+          "max_absolute": 1.1844098273835334e-07,
+          "max_over_reference_scale": 0.03362142626918214
+        }
+      }
+    },
+    "0.5/wider_extra_vs_wider_tight": {
+      "speed_fraction": 0.012884699820525203,
+      "outlet_temperature_delta_K": 4.499699858776921,
+      "edge_delta_m": [
+        1.434091612828516e-06,
+        -1.1253527170962396e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 6.32833099072036,
+          "max_over_reference_scale": 0.004731171544642594
+        },
+        "hrr_W_m3": {
+          "max_absolute": 38496745.65141177,
+          "max_over_reference_scale": 0.020240038051212363
+        },
+        "O": {
+          "max_absolute": 3.5928235765729285e-07,
+          "max_over_reference_scale": 0.013165145476723131
+        },
+        "OH": {
+          "max_absolute": 4.2202902175504143e-07,
+          "max_over_reference_scale": 0.012615801469415235
+        },
+        "HO2": {
+          "max_absolute": 5.453639236995514e-08,
+          "max_over_reference_scale": 0.015321804686740484
+        }
+      }
+    },
+    "0.5/wider_velocity": {
+      "speed_fraction": 0.031026418199003647,
+      "outlet_temperature_delta_K": 11.632909082513152,
+      "edge_delta_m": [
+        3.769855706934331e-06,
+        -3.1067025027860934e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 16.4820075867965,
+          "max_over_reference_scale": 0.012369083086756364
+        },
+        "hrr_W_m3": {
+          "max_absolute": 93775885.83969712,
+          "max_over_reference_scale": 0.05030005487717853
+        },
+        "O": {
+          "max_absolute": 8.824274165417273e-07,
+          "max_over_reference_scale": 0.03276641836349923
+        },
+        "OH": {
+          "max_absolute": 1.054390678095662e-06,
+          "max_over_reference_scale": 0.03193907558628161
+        },
+        "HO2": {
+          "max_absolute": 1.438087895257881e-07,
+          "max_over_reference_scale": 0.040822496589568893
+        }
+      }
+    },
+    "0.5/wider_velocity_vs_wider_extra": {
+      "speed_fraction": 0.005732469069567925,
+      "outlet_temperature_delta_K": 2.0675010021441267,
+      "edge_delta_m": [
+        6.55161795020591e-07,
+        -5.192409716920764e-07
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.9006085677546025,
+          "max_over_reference_scale": 0.0021612753295441748
+        },
+        "hrr_W_m3": {
+          "max_absolute": 17547787.638948202,
+          "max_over_reference_scale": 0.009042989699222655
+        },
+        "O": {
+          "max_absolute": 1.6260666428274676e-07,
+          "max_over_reference_scale": 0.005881075393330171
+        },
+        "OH": {
+          "max_absolute": 1.921260888102243e-07,
+          "max_over_reference_scale": 0.0056718546339155984
+        },
+        "HO2": {
+          "max_absolute": 2.5408146487780346e-08,
+          "max_over_reference_scale": 0.007070734538825636
+        }
+      }
+    },
+    "0.7/tight": {
+      "speed_fraction": 0.0037521655573338197,
+      "outlet_temperature_delta_K": 5.129076310837036,
+      "edge_delta_m": [
+        7.219621705488238e-07,
+        -1.6564698872316083e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 5.129076310837036,
+          "max_over_reference_scale": 0.0029983843472139045
+        },
+        "hrr_W_m3": {
+          "max_absolute": 57191447.75113201,
+          "max_over_reference_scale": 0.007221234168582902
+        },
+        "O": {
+          "max_absolute": 1.9558788635687168e-07,
+          "max_over_reference_scale": 0.003149787564671939
+        },
+        "OH": {
+          "max_absolute": 3.36861058881099e-07,
+          "max_over_reference_scale": 0.0046038735184610645
+        },
+        "HO2": {
+          "max_absolute": 1.1920961538901968e-07,
+          "max_over_reference_scale": 0.017794851879345333
+        }
+      }
+    },
+    "0.7/wide": {
+      "speed_fraction": 0.0022431206740596288,
+      "outlet_temperature_delta_K": 2.557319878578028,
+      "edge_delta_m": [
+        7.96016043613226e-08,
+        -1.9071665143303128e-08
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.167123868385488,
+          "max_over_reference_scale": 0.0012668694890952555
+        },
+        "hrr_W_m3": {
+          "max_absolute": 23261309.117469788,
+          "max_over_reference_scale": 0.002937071307164401
+        },
+        "O": {
+          "max_absolute": 1.1164558750684144e-07,
+          "max_over_reference_scale": 0.0017979635126170322
+        },
+        "OH": {
+          "max_absolute": 7.419363087400794e-07,
+          "max_over_reference_scale": 0.010140029053933667
+        },
+        "HO2": {
+          "max_absolute": 1.1458487562139863e-08,
+          "max_over_reference_scale": 0.0017104500191884768
+        }
+      }
+    },
+    "0.7/wider_tight": {
+      "speed_fraction": 0.005556874643463994,
+      "outlet_temperature_delta_K": 6.7172636086340844,
+      "edge_delta_m": [
+        8.02270402217839e-07,
+        -1.6372028735007387e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 6.4400286885254445,
+          "max_over_reference_scale": 0.003764748279233918
+        },
+        "hrr_W_m3": {
+          "max_absolute": 76784978.07232761,
+          "max_over_reference_scale": 0.009695196206653224
+        },
+        "O": {
+          "max_absolute": 2.640942002131574e-07,
+          "max_over_reference_scale": 0.004253027338388429
+        },
+        "OH": {
+          "max_absolute": 5.788772171668972e-07,
+          "max_over_reference_scale": 0.007911503631222028
+        },
+        "HO2": {
+          "max_absolute": 1.2894695816678675e-07,
+          "max_over_reference_scale": 0.019248380370846013
+        }
+      }
+    },
+    "0.7/wider_extra": {
+      "speed_fraction": 0.006725845025629118,
+      "outlet_temperature_delta_K": 8.672741304457077,
+      "edge_delta_m": [
+        1.1762205274619636e-06,
+        -2.4947107679644705e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 8.402589287645014,
+          "max_over_reference_scale": 0.0049120330190662535
+        },
+        "hrr_W_m3": {
+          "max_absolute": 100318919.0082798,
+          "max_over_reference_scale": 0.01266669116071733
+        },
+        "O": {
+          "max_absolute": 3.4119384454421223e-07,
+          "max_over_reference_scale": 0.005494655874173532
+        },
+        "OH": {
+          "max_absolute": 5.841214074295129e-07,
+          "max_over_reference_scale": 0.007983175877209802
+        },
+        "HO2": {
+          "max_absolute": 1.912515378801198e-07,
+          "max_over_reference_scale": 0.028548811076754884
+        }
+      }
+    },
+    "0.7/wider_extra_vs_wider_tight": {
+      "speed_fraction": 0.0011625104572823286,
+      "outlet_temperature_delta_K": 1.9554776958229922,
+      "edge_delta_m": [
+        3.739501252441246e-07,
+        -8.575078944637318e-07
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.044034128861199,
+          "max_over_reference_scale": 0.0011902391452722131
+        },
+        "hrr_W_m3": {
+          "max_absolute": 23572072.01077366,
+          "max_over_reference_scale": 0.0029478233784475706
+        },
+        "O": {
+          "max_absolute": 7.797421549436749e-08,
+          "max_over_reference_scale": 0.0012508343125713852
+        },
+        "OH": {
+          "max_absolute": 1.389484972414871e-07,
+          "max_over_reference_scale": 0.0018890062091024376
+        },
+        "HO2": {
+          "max_absolute": 6.234419929283554e-08,
+          "max_over_reference_scale": 0.009236676200340015
+        }
+      }
+    },
+    "1.5/tight": {
+      "speed_fraction": -0.00014214230171349929,
+      "outlet_temperature_delta_K": -0.22816331516014543,
+      "edge_delta_m": [
+        6.758506377577042e-07,
+        -3.122986074102622e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 4.00359304786673,
+          "max_over_reference_scale": 0.0020585439058603324
+        },
+        "hrr_W_m3": {
+          "max_absolute": 250472168.08094597,
+          "max_over_reference_scale": 0.010972768889312232
+        },
+        "O": {
+          "max_absolute": 1.507706656880619e-07,
+          "max_over_reference_scale": 0.00317244847331436
+        },
+        "OH": {
+          "max_absolute": 3.639064124489664e-07,
+          "max_over_reference_scale": 0.006617215052430451
+        },
+        "HO2": {
+          "max_absolute": 2.4912664524699805e-07,
+          "max_over_reference_scale": 0.023018019378597078
+        }
+      }
+    },
+    "1.5/wide": {
+      "speed_fraction": -2.55351295663786e-15,
+      "outlet_temperature_delta_K": 5.384323902649157,
+      "edge_delta_m": [
+        1.7753810574450135e-18,
+        7.26415455565288e-18
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 1.9405455037567663,
+          "max_over_reference_scale": 0.0009977782639351146
+        },
+        "hrr_W_m3": {
+          "max_absolute": 725475.8445249044,
+          "max_over_reference_scale": 3.17818895318452e-05
+        },
+        "O": {
+          "max_absolute": 1.3393355807894556e-08,
+          "max_over_reference_scale": 0.0002818169634749809
+        },
+        "OH": {
+          "max_absolute": 4.0318518105982947e-07,
+          "max_over_reference_scale": 0.0073314537962425996
+        },
+        "HO2": {
+          "max_absolute": 4.052003689278645e-12,
+          "max_over_reference_scale": 3.7438427892564655e-07
+        }
+      }
+    },
+    "1.5/wider_tight": {
+      "speed_fraction": -0.0005165610646777896,
+      "outlet_temperature_delta_K": 5.335953912131117,
+      "edge_delta_m": [
+        8.09610638411335e-07,
+        -3.3212865183387084e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 4.861053019240671,
+          "max_over_reference_scale": 0.002499427626430166
+        },
+        "hrr_W_m3": {
+          "max_absolute": 301905022.35273075,
+          "max_over_reference_scale": 0.013225956648918255
+        },
+        "O": {
+          "max_absolute": 2.0700042473919945e-07,
+          "max_over_reference_scale": 0.004355609749697451
+        },
+        "OH": {
+          "max_absolute": 5.276446564769016e-07,
+          "max_over_reference_scale": 0.009594604666833385
+        },
+        "HO2": {
+          "max_absolute": 3.0302792646324843e-07,
+          "max_over_reference_scale": 0.027998220249269755
+        }
+      }
+    },
+    "1.5/wider_extra": {
+      "speed_fraction": -0.0006630825441082955,
+      "outlet_temperature_delta_K": 5.064316172049985,
+      "edge_delta_m": [
+        1.1878342652717747e-06,
+        -4.872968312423086e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 7.113298764519868,
+          "max_over_reference_scale": 0.0036574740857012395
+        },
+        "hrr_W_m3": {
+          "max_absolute": 442827355.96279526,
+          "max_over_reference_scale": 0.019399529584758653
+        },
+        "O": {
+          "max_absolute": 2.8463326363648836e-07,
+          "max_over_reference_scale": 0.00598912499694269
+        },
+        "OH": {
+          "max_absolute": 6.446726213301959e-07,
+          "max_over_reference_scale": 0.01172262215729495
+        },
+        "HO2": {
+          "max_absolute": 4.4584713791411566e-07,
+          "max_over_reference_scale": 0.041193980074770105
+        }
+      }
+    },
+    "1.5/wider_extra_vs_wider_tight": {
+      "speed_fraction": -0.00014659720583931612,
+      "outlet_temperature_delta_K": -0.2716377400811325,
+      "edge_delta_m": [
+        3.7822362686043976e-07,
+        -1.5516817940843777e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.252879111035327,
+          "max_over_reference_scale": 0.001155202694607723
+        },
+        "hrr_W_m3": {
+          "max_absolute": 140964091.60509777,
+          "max_over_reference_scale": 0.006168510389107475
+        },
+        "O": {
+          "max_absolute": 8.358153930160343e-08,
+          "max_over_reference_scale": 0.0017574157375348238
+        },
+        "OH": {
+          "max_absolute": 2.0507469166429887e-07,
+          "max_over_reference_scale": 0.0037434694407014737
+        },
+        "HO2": {
+          "max_absolute": 1.4296359855639184e-07,
+          "max_over_reference_scale": 0.013166393061998304
+        }
+      }
+    },
+    "2.0/tight": {
+      "speed_fraction": -9.702318542281763e-05,
+      "outlet_temperature_delta_K": 1.6390927100769659,
+      "edge_delta_m": [
+        7.615768406994759e-07,
+        -2.72813273466231e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 3.9749685900757186,
+          "max_over_reference_scale": 0.0022691470111460637
+        },
+        "hrr_W_m3": {
+          "max_absolute": 220854707.61854458,
+          "max_over_reference_scale": 0.010973619158201815
+        },
+        "O": {
+          "max_absolute": 9.598518525847968e-08,
+          "max_over_reference_scale": 0.0036294385012434014
+        },
+        "OH": {
+          "max_absolute": 3.099824898919349e-07,
+          "max_over_reference_scale": 0.012153473306945082
+        },
+        "HO2": {
+          "max_absolute": 2.427019515949587e-07,
+          "max_over_reference_scale": 0.023776653426038012
+        }
+      }
+    },
+    "2.0/wide": {
+      "speed_fraction": -8.215650382226158e-15,
+      "outlet_temperature_delta_K": 7.712874117191859,
+      "edge_delta_m": [
+        4.20128341838133e-18,
+        -2.6942423986264785e-17
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.3597069444272165,
+          "max_over_reference_scale": 0.0013470601940091386
+        },
+        "hrr_W_m3": {
+          "max_absolute": 638018.6342132995,
+          "max_over_reference_scale": 3.170126452448294e-05
+        },
+        "O": {
+          "max_absolute": 3.749770815295834e-09,
+          "max_over_reference_scale": 0.0001417881575289374
+        },
+        "OH": {
+          "max_absolute": 2.3761296037282628e-07,
+          "max_over_reference_scale": 0.009316083538402724
+        },
+        "HO2": {
+          "max_absolute": 6.83157504600564e-13,
+          "max_over_reference_scale": 6.692652908449862e-08
+        }
+      }
+    },
+    "2.0/wider_tight": {
+      "speed_fraction": -0.0007704882980453798,
+      "outlet_temperature_delta_K": 10.553092173002824,
+      "edge_delta_m": [
+        8.776965199918822e-07,
+        -2.8803896981126733e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 4.662173506764475,
+          "max_over_reference_scale": 0.002661444194737008
+        },
+        "hrr_W_m3": {
+          "max_absolute": 259780365.32438946,
+          "max_over_reference_scale": 0.01290772030439173
+        },
+        "O": {
+          "max_absolute": 1.1219656364845315e-07,
+          "max_over_reference_scale": 0.004242431024291087
+        },
+        "OH": {
+          "max_absolute": 3.634996695126391e-07,
+          "max_over_reference_scale": 0.014251719611792692
+        },
+        "HO2": {
+          "max_absolute": 2.830948225984846e-07,
+          "max_over_reference_scale": 0.02773380040578832
+        }
+      }
+    },
+    "2.0/wider_extra": {
+      "speed_fraction": -0.0011938239965187947,
+      "outlet_temperature_delta_K": 10.349964359627847,
+      "edge_delta_m": [
+        1.3337790158746848e-06,
+        -4.292665096841078e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 7.099244260524074,
+          "max_over_reference_scale": 0.004052668223689583
+        },
+        "hrr_W_m3": {
+          "max_absolute": 395495420.9674711,
+          "max_over_reference_scale": 0.019651001218437752
+        },
+        "O": {
+          "max_absolute": 1.7068858794155686e-07,
+          "max_over_reference_scale": 0.0064541598907132125
+        },
+        "OH": {
+          "max_absolute": 5.53489468721574e-07,
+          "max_over_reference_scale": 0.02170064343353054
+        },
+        "HO2": {
+          "max_absolute": 4.3592087650843434e-07,
+          "max_over_reference_scale": 0.0427056294100729
+        }
+      }
+    },
+    "2.0/wider_extra_vs_wider_tight": {
+      "speed_fraction": -0.00042366212518318846,
+      "outlet_temperature_delta_K": -0.20312781337497654,
+      "edge_delta_m": [
+        4.560824958828026e-07,
+        -1.412275398728405e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.437617946204682,
+          "max_over_reference_scale": 0.0013832035259715436
+        },
+        "hrr_W_m3": {
+          "max_absolute": 135835784.50231075,
+          "max_over_reference_scale": 0.006740603719496227
+        },
+        "O": {
+          "max_absolute": 5.851498868356501e-08,
+          "max_over_reference_scale": 0.0022102072093823978
+        },
+        "OH": {
+          "max_absolute": 1.9019693327285736e-07,
+          "max_over_reference_scale": 0.007457315511727377
+        },
+        "HO2": {
+          "max_absolute": 1.5287899884572946e-07,
+          "max_over_reference_scale": 0.014921270079474193
+        }
+      }
+    },
+    "2.5/tight": {
+      "speed_fraction": -0.001056715822687293,
+      "outlet_temperature_delta_K": -0.4073193525309762,
+      "edge_delta_m": [
+        7.451586732536207e-07,
+        -2.854619872560884e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 3.4584664332537614,
+          "max_over_reference_scale": 0.0021696082128583125
+        },
+        "hrr_W_m3": {
+          "max_absolute": 144483093.83217335,
+          "max_over_reference_scale": 0.009275871027125614
+        },
+        "O": {
+          "max_absolute": 6.750828168147365e-08,
+          "max_over_reference_scale": 0.004483890932800316
+        },
+        "OH": {
+          "max_absolute": 1.9943352871334809e-07,
+          "max_over_reference_scale": 0.013960591976074908
+        },
+        "HO2": {
+          "max_absolute": 2.0460951511790827e-07,
+          "max_over_reference_scale": 0.022251060915874137
+        }
+      }
+    },
+    "2.5/wide": {
+      "speed_fraction": -1.8030021919912542e-13,
+      "outlet_temperature_delta_K": 6.779876089514119,
+      "edge_delta_m": [
+        -2.747097254535147e-17,
+        -8.1309741925550405e-16
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.017378066979063,
+          "max_over_reference_scale": 0.0012655667206924862
+        },
+        "hrr_W_m3": {
+          "max_absolute": 454422.0077630349,
+          "max_over_reference_scale": 2.917407029498948e-05
+        },
+        "O": {
+          "max_absolute": 1.0911003575667105e-09,
+          "max_over_reference_scale": 7.247073808147563e-05
+        },
+        "OH": {
+          "max_absolute": 1.1281897023060652e-07,
+          "max_over_reference_scale": 0.007897466492779472
+        },
+        "HO2": {
+          "max_absolute": 1.5040528055689127e-13,
+          "max_over_reference_scale": 1.6356409709548312e-08
+        }
+      }
+    },
+    "2.5/wider_tight": {
+      "speed_fraction": -0.0013778304704330502,
+      "outlet_temperature_delta_K": 9.643521205349089,
+      "edge_delta_m": [
+        7.76484588393305e-07,
+        -2.9301400501578864e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 3.626963333789945,
+          "max_over_reference_scale": 0.0022753117859013908
+        },
+        "hrr_W_m3": {
+          "max_absolute": 152276629.15674496,
+          "max_over_reference_scale": 0.009776219037392099
+        },
+        "O": {
+          "max_absolute": 7.09406321066724e-08,
+          "max_over_reference_scale": 0.00471186718351217
+        },
+        "OH": {
+          "max_absolute": 2.0967641622494556e-07,
+          "max_over_reference_scale": 0.014677606683324958
+        },
+        "HO2": {
+          "max_absolute": 2.1347092100703675e-07,
+          "max_over_reference_scale": 0.023214729111488884
+        }
+      }
+    },
+    "2.5/wider_extra": {
+      "speed_fraction": -0.0019765227708373745,
+      "outlet_temperature_delta_K": 9.372062280678165,
+      "edge_delta_m": [
+        1.15099262639639e-06,
+        -4.357443354600617e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 5.37338354190706,
+          "max_over_reference_scale": 0.0033708978497707
+        },
+        "hrr_W_m3": {
+          "max_absolute": 225890211.28198242,
+          "max_over_reference_scale": 0.014502239746995497
+        },
+        "O": {
+          "max_absolute": 1.052645911460675e-07,
+          "max_over_reference_scale": 0.006991659897548755
+        },
+        "OH": {
+          "max_absolute": 3.111751023097923e-07,
+          "max_over_reference_scale": 0.02178263938108627
+        },
+        "HO2": {
+          "max_absolute": 3.175633611331524e-07,
+          "max_over_reference_scale": 0.034534668092789274
+        }
+      }
+    },
+    "2.5/wider_extra_vs_wider_tight": {
+      "speed_fraction": -0.0005995183350339106,
+      "outlet_temperature_delta_K": -0.2714589246709238,
+      "edge_delta_m": [
+        3.74508038003085e-07,
+        -1.4273033044427306e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 1.746838909410826,
+          "max_over_reference_scale": 0.0010892590451260394
+        },
+        "hrr_W_m3": {
+          "max_absolute": 73661329.62295914,
+          "max_over_reference_scale": 0.00472578825790545
+        },
+        "O": {
+          "max_absolute": 3.4336126171693794e-08,
+          "max_over_reference_scale": 0.0022805477705259607
+        },
+        "OH": {
+          "max_absolute": 1.0159440543312939e-07,
+          "max_over_reference_scale": 0.0070894099272041725
+        },
+        "HO2": {
+          "max_absolute": 1.0420509812576688e-07,
+          "max_over_reference_scale": 0.01129294035934855
+        }
+      }
+    },
+    "3.0/tight": {
+      "speed_fraction": -0.0013910087371263868,
+      "outlet_temperature_delta_K": -0.539910078396133,
+      "edge_delta_m": [
+        6.531449482658283e-07,
+        -2.778677990188073e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.6546122862400807,
+          "max_over_reference_scale": 0.0018147345312113457
+        },
+        "hrr_W_m3": {
+          "max_absolute": 78699396.14884663,
+          "max_over_reference_scale": 0.006828403637620041
+        },
+        "O": {
+          "max_absolute": 4.0735424000689965e-08,
+          "max_over_reference_scale": 0.004569476964613262
+        },
+        "OH": {
+          "max_absolute": 1.0632681534166568e-07,
+          "max_over_reference_scale": 0.010578428535542396
+        },
+        "HO2": {
+          "max_absolute": 1.4736841908659595e-07,
+          "max_over_reference_scale": 0.0179790006841564
+        }
+      }
+    },
+    "3.0/wide": {
+      "speed_fraction": -9.336864614795104e-12,
+      "outlet_temperature_delta_K": 5.358651147437968,
+      "edge_delta_m": [
+        -7.621128120943732e-16,
+        -2.883397730649162e-14
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 1.596383756252635,
+          "max_over_reference_scale": 0.0010913129358109698
+        },
+        "hrr_W_m3": {
+          "max_absolute": 307011.0954234381,
+          "max_over_reference_scale": 2.663801481798081e-05
+        },
+        "O": {
+          "max_absolute": 3.4328292291087883e-10,
+          "max_over_reference_scale": 3.850759988553948e-05
+        },
+        "OH": {
+          "max_absolute": 5.3959317041692496e-08,
+          "max_over_reference_scale": 0.005368399094038708
+        },
+        "HO2": {
+          "max_absolute": 4.076032046292689e-14,
+          "max_over_reference_scale": 4.972773909305322e-09
+        }
+      }
+    },
+    "3.0/wider_tight": {
+      "speed_fraction": -0.0017037870651428477,
+      "outlet_temperature_delta_K": 7.4860274654508885,
+      "edge_delta_m": [
+        6.588803096405917e-07,
+        -2.831336180500173e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 2.6900083636554655,
+          "max_over_reference_scale": 0.0018389318440498652
+        },
+        "hrr_W_m3": {
+          "max_absolute": 80679294.5064435,
+          "max_over_reference_scale": 0.007000190789856413
+        },
+        "O": {
+          "max_absolute": 4.1592125998094785e-08,
+          "max_over_reference_scale": 0.004665577106902519
+        },
+        "OH": {
+          "max_absolute": 1.0863443807110322e-07,
+          "max_over_reference_scale": 0.010808013349607475
+        },
+        "HO2": {
+          "max_absolute": 1.4791659992823425e-07,
+          "max_over_reference_scale": 0.01804587894605229
+        }
+      }
+    },
+    "3.0/wider_extra": {
+      "speed_fraction": -0.0024653290247316217,
+      "outlet_temperature_delta_K": 7.142683640375026,
+      "edge_delta_m": [
+        9.954518111376833e-07,
+        -4.306631194738657e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 4.065764577099344,
+          "max_over_reference_scale": 0.00277942033647726
+        },
+        "hrr_W_m3": {
+          "max_absolute": 121870303.80442381,
+          "max_over_reference_scale": 0.010574155159234764
+        },
+        "O": {
+          "max_absolute": 6.2800026419003e-08,
+          "max_over_reference_scale": 0.007044563328808803
+        },
+        "OH": {
+          "max_absolute": 1.6417488937138405e-07,
+          "max_over_reference_scale": 0.016333719099599606
+        },
+        "HO2": {
+          "max_absolute": 2.252198738447455e-07,
+          "max_over_reference_scale": 0.02747690645687736
+        }
+      }
+    },
+    "3.0/wider_extra_vs_wider_tight": {
+      "speed_fraction": -0.0007628416793747927,
+      "outlet_temperature_delta_K": -0.3433438250758627,
+      "edge_delta_m": [
+        3.365715014970916e-07,
+        -1.4752950142384838e-06
+      ],
+      "profile_delta": {
+        "T_K": {
+          "max_absolute": 1.3758534511595713,
+          "max_over_reference_scale": 0.0009357661211323955
+        },
+        "hrr_W_m3": {
+          "max_absolute": 41191518.6195364,
+          "max_over_reference_scale": 0.0035733708606997478
+        },
+        "O": {
+          "max_absolute": 2.1209239527906993e-08,
+          "max_over_reference_scale": 0.0023806544219170758
+        },
+        "OH": {
+          "max_absolute": 5.557272954913867e-08,
+          "max_over_reference_scale": 0.00551467705942696
+        },
+        "HO2": {
+          "max_absolute": 7.730845527051686e-08,
+          "max_over_reference_scale": 0.009405072720024648
+        }
+      }
+    }
+  },
+  "inlet_temperature_K": 300,
+  "inlet_pressure_Pa": 101325.0,
+  "air_O2_N2": [
+    1,
+    3.76
+  ],
+  "transport": "mixture-averaged",
+  "soret": false,
+  "energy": true,
+  "initial_width_m": 0.06,
+  "windows_m": {
+    "products_25mm": 0.025,
+    "products_5mm": 0.005
+  },
+  "zone_levels": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "fine_grid": {
+    "ratio": 2.5,
+    "slope": 0.015,
+    "curve": 0.03,
+    "prune": 0.0
+  },
+  "tight_grid": {
+    "ratio": 2.5,
+    "slope": 0.0075,
+    "curve": 0.015,
+    "prune": 0.0
+  },
+  "extra_grid": {
+    "ratio": 2.5,
+    "slope": 0.00375,
+    "curve": 0.0075,
+    "prune": 0.0
+  },
+  "velocity_grid": {
+    "ratio": 2.5,
+    "slope": 0.001875,
+    "curve": 0.00375,
+    "prune": 0.0
+  },
+  "steady_rtol_atol": [
+    1e-08,
+    1e-13
+  ],
+  "transient_rtol_atol": [
+    1e-06,
+    1e-12
+  ],
+  "source_atol": 1e-20,
+  "source_rtol": 1e-10,
+  "root_rtol": 1e-09,
+  "real_rtol": 1e-07,
+  "root_merge_rtol": 1e-09,
+  "weak_slope": 1e-06,
+  "negative_c_atol": 1e-16,
+  "activity_fraction": 1e-10,
+  "concentration_fraction": 1e-08,
+  "minimum_denominator_coverage": 0.95,
+  "max_grid_points": 4000,
+  "numerical_screen": {
+    "metric_absolute": 0.002,
+    "metric_relative": 0.05,
+    "speed_fraction": 0.005,
+    "radical_profile_fraction_of_peak": 0.01
+  },
+  "mechanism": "C:\\My_program\\Research\\AI_for_research_2026\\mechanisms\\Warnatz.yaml",
+  "legacy": "C:\\My_program\\Research\\AI_for_research_2026\\tools\\qss_diagnostics\\qss_manual_fr.py",
+  "sha256": {
+    "Warnatz.yaml": "dfa456b4e01705f1b5a9fdf876c6a6964250b38ba47e1bfa94b568257355552f",
+    "qss_manual_fr.py": "2c4909a176fe925cada9a8d7892fa91179d5395a33b211e8df96732fc6c5a949",
+    "qss_series.py": "2f8a6ad8c4ce46ea352a9500949ac3a10856492409023784a8e4e0b61aa1cab8",
+    "qss_phi07_control.py": "c3119a1a7db15d413c921ef29d8bb6d4335a2f9fda02ada42add4318ac8f151c",
+    "flames.yaml": "4fa20da2039480a3b66672f95d8201c544e57c53b15b59864990460b668e8166"
+  },
+  "versions": {
+    "python": "3.12.4",
+    "cantera": "3.2.0",
+    "numpy": "1.26.4"
+  }
+}

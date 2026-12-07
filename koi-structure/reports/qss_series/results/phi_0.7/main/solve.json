@@ -1,0 +1,10 @@
+{
+  "restored": "C:\\Users\\user\\Documents\\tree\\AI_for_research_2026\\koi-structure\\reports\\qss_phi07_control\\flames.yaml",
+  "name": "fine",
+  "criteria": {
+    "ratio": 2.5,
+    "slope": 0.015,
+    "curve": 0.03,
+    "prune": 0.0
+  }
+}

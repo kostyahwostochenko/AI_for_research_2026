@@ -1,0 +1,144 @@
+{
+  "nodes": 560,
+  "x_min_m": 0.0,
+  "x_max_m": 0.06,
+  "width_m": 0.06,
+  "peak_x_m": 0.021042497481747528,
+  "peak_hrr_W_m3": 15576229375.188137,
+  "peak_node": 263,
+  "speed_m_s": 2.791450025233662,
+  "T_inlet_K": 300.0,
+  "T_outlet_K": 1894.051134558283,
+  "min_spacing_m": 3.662109374878708e-07,
+  "max_spacing_m": 0.006,
+  "min_concentration": -5.115246498274188e-20,
+  "checks": {
+    "source_directions": {
+      "max_absolute": 7.482903185973555e-14,
+      "max_error_over_tolerance": 7.2875057300247515e-06
+    },
+    "source_pairs": {
+      "max_absolute": 4.973799150320701e-14,
+      "max_error_over_tolerance": 4.606629011130538e-06
+    },
+    "O_directions": {
+      "max_absolute": 9.947598300641403e-14,
+      "max_error_over_tolerance": 2.680254971352718e-06
+    },
+    "O_pairs": {
+      "max_absolute": 4.263256414560601e-14,
+      "max_error_over_tolerance": 1.359728040889599e-06
+    },
+    "H_directions": {
+      "max_absolute": 1.1368683772161603e-13,
+      "max_error_over_tolerance": 1.5907840640281226e-06
+    },
+    "H_pairs": {
+      "max_absolute": 6.755707104844078e-14,
+      "max_error_over_tolerance": 1.6897600481377816e-06
+    },
+    "N_directions": {
+      "max_absolute": 0.0,
+      "max_error_over_tolerance": 0.0
+    },
+    "N_pairs": {
+      "max_absolute": 0.0,
+      "max_error_over_tolerance": 0.0
+    },
+    "mass_directions": {
+      "max_absolute": 1.8189894035458565e-12,
+      "max_error_over_tolerance": 2.463898854363713e-06
+    },
+    "mass_pairs": {
+      "max_absolute": 6.154690831443374e-13,
+      "max_error_over_tolerance": 1.2927081260967699e-06
+    },
+    "mass_action_max_absolute": 8.384404281969182e-13,
+    "mass_action_max_error_over_tolerance": 0.00010687924029549851,
+    "polynomial_max_absolute": 8.405741380723697e-13,
+    "polynomial_max_error_over_tolerance": 8.060013573065358e-05
+  },
+  "phi": 2.5,
+  "case": "main",
+  "solve": {
+    "attempts": [
+      {
+        "initial_width_m": 0.06,
+        "width_m": 0.06,
+        "downstream_available_m": 0.03819545189029579,
+        "restart": null
+      }
+    ],
+    "criteria": {
+      "ratio": 2.5,
+      "slope": 0.015,
+      "curve": 0.03,
+      "prune": 0.0
+    }
+  },
+  "polynomial_degrees": {
+    "O": 3,
+    "OH": 3,
+    "HO2": 2
+  },
+  "root_status_counts": {
+    "O": {
+      "weak_sensitivity": 13,
+      "no_nonnegative_root": 5,
+      "ok": 542
+    },
+    "OH": {
+      "no_nonnegative_root": 7,
+      "weak_sensitivity": 3,
+      "ok": 550
+    },
+    "HO2": {
+      "ok": 552,
+      "weak_sensitivity": 3,
+      "no_nonnegative_root": 5
+    }
+  },
+  "negative_nodes_by_species": {
+    "N2": 0,
+    "H": 5,
+    "O": 7,
+    "OH": 5,
+    "HO2": 8,
+    "H2": 0,
+    "H2O": 0,
+    "H2O2": 0,
+    "O2": 0
+  },
+  "temperature_decreasing_intervals": 0,
+  "pressure_Pa": 101325.00000000001,
+  "actual_X_inlet": [
+    0.3852459016393443,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5122950819672131,
+    0.0,
+    0.0,
+    0.1024590163934426
+  ],
+  "zone_edges_xi_m": {
+    "0.05": [
+      -0.00012384394758474865,
+      0.0007620506238889318
+    ],
+    "0.1": [
+      -0.0001157992810278545,
+      0.00043123388657209443
+    ],
+    "0.2": [
+      -0.00010602009750392017,
+      0.000279911221462077
+    ]
+  },
+  "other_nodes_above_threshold": {
+    "0.05": 0,
+    "0.1": 0,
+    "0.2": 0
+  }
+}

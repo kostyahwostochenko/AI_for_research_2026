@@ -1,0 +1,16 @@
+{
+  "attempts": [
+    {
+      "initial_width_m": 0.06,
+      "width_m": 0.06,
+      "downstream_available_m": 0.0382024188791237,
+      "restart": "C:\\Users\\user\\Documents\\tree\\AI_for_research_2026\\koi-structure\\reports\\qss_series\\results\\phi_2.0\\main"
+    }
+  ],
+  "criteria": {
+    "ratio": 2.5,
+    "slope": 0.0075,
+    "curve": 0.015,
+    "prune": 0.0
+  }
+}
