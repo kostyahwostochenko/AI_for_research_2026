@@ -1,0 +1,17 @@
+# Local Python and IDE files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.numba_cache/
+*.nbc
+*.nbi
+.vscode/
+.idea/
+.env
+# Large newly generated Hopf runs (curate before adding)
+/tools/burner_hopf/runs/
+# OS files
+.DS_Store
+Thumbs.db

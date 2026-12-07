@@ -1,0 +1,7 @@
+cantera==3.2.0
+numpy==1.26.4
+scipy==1.13.1
+numba==0.59.1
+threadpoolctl==2.2.0
+# Used by original_warnatz/hopf_h2.py for plots.
+matplotlib==3.8.4
