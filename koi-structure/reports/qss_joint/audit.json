@@ -1,0 +1,1260 @@
+{
+  "input_sha256": {
+    "Warnatz.yaml": "dfa456b4e01705f1b5a9fdf876c6a6964250b38ba47e1bfa94b568257355552f",
+    "qss_manual_fr.py": "2c4909a176fe925cada9a8d7892fa91179d5395a33b211e8df96732fc6c5a949",
+    "qss_series.py": "2f8a6ad8c4ce46ea352a9500949ac3a10856492409023784a8e4e0b61aa1cab8",
+    "qss_phi07_control.py": "c3119a1a7db15d413c921ef29d8bb6d4335a2f9fda02ada42add4318ac8f151c"
+  },
+  "versions": {
+    "cantera": "3.2.0",
+    "scipy": "1.13.1",
+    "numpy": "1.26.4",
+    "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]"
+  },
+  "deadline_unix": 1796850757.0,
+  "cases": {
+    "0.7/main": {
+      "status_counts": {
+        "weak_sensitivity": 11,
+        "no_confirmed_root": 1,
+        "ok": 428
+      },
+      "nodes": 440,
+      "input_sha256": {
+        "profiles.npz": "2cf9beef8a6b5685ec9007df43679da25cf9f0bf8d6ecef813f34852411eca32",
+        "settings.json": "cf413a44192d867307457b2df412145d0ff6482219f32a2553aa9ffdf0c13837"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 1.0841987843643031e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 4.3655745685100555e-11,
+          "max_error_over_tolerance": 4.304239160473309e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.0003291124732509089
+        },
+        "direction_source": {
+          "max_absolute": 8.516798377655732e-14,
+          "max_error_over_tolerance": 5.710941153779056e-06
+        },
+        "O_assembly": {
+          "max_absolute": 8.171241461241152e-14,
+          "max_error_over_tolerance": 2.297983683146979e-06
+        },
+        "O_cantera": {
+          "max_absolute": 2.842170943040401e-14,
+          "max_error_over_tolerance": 1.6076130171763135e-06
+        },
+        "H_assembly": {
+          "max_absolute": 9.947598300641403e-14,
+          "max_error_over_tolerance": 2.339249308416658e-06
+        },
+        "H_cantera": {
+          "max_absolute": 4.263256414560601e-14,
+          "max_error_over_tolerance": 2.0011837453439807e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 1.3642420526593924e-12,
+          "max_error_over_tolerance": 2.2686102119667336e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 4.547473508864641e-13,
+          "max_error_over_tolerance": 1.8518861030255532e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 2.1316282072803006e-14,
+          "max_error_over_tolerance": 1.2570208692004971e-05
+        },
+        "archived_source": {
+          "max_absolute": 6.397139762359672e-13,
+          "max_error_over_tolerance": 6.489306919193745e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 2.984279490192421e-13,
+          "max_error_over_tolerance": 0.00010783389088623994
+        },
+        "mass_action_candidate": {
+          "max_absolute": 5.613287612504791e-13,
+          "max_error_over_tolerance": 0.00029258834795561683
+        }
+      },
+      "max_abs_residual": 1.2011711070236686e-12,
+      "max_residual_over_tolerance": 7.738361899965996e-06,
+      "pressure_delta_range_Pa": [
+        -14.500329255635734,
+        44.09841311202035
+      ]
+    },
+    "2.0/main": {
+      "status_counts": {
+        "no_confirmed_root": 2,
+        "weak_sensitivity": 15,
+        "ok": 531
+      },
+      "nodes": 548,
+      "input_sha256": {
+        "profiles.npz": "b5627c372d85bb8921c5f2fb58996be5eb2445a45687d3246267924e262e3427",
+        "settings.json": "8b673703d86cda146ce149559f881e3d5b7ad53b6589da257ec5b7be5ef7d616"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 1.0842021724855044e-19,
+          "max_error_over_tolerance": 5.404096041816635e-08
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297746e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 0.00038886365044159217
+        },
+        "direction_source": {
+          "max_absolute": 1.2789769243681803e-13,
+          "max_error_over_tolerance": 8.08684121880246e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.4210854715202004e-13,
+          "max_error_over_tolerance": 2.7937254299623127e-06
+        },
+        "O_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.8050155756378382e-06
+        },
+        "H_assembly": {
+          "max_absolute": 2.2737367544323206e-13,
+          "max_error_over_tolerance": 2.457407714059855e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.7053025658242404e-13,
+          "max_error_over_tolerance": 2.320796464444741e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 2.0463630789890885e-12,
+          "max_error_over_tolerance": 2.7406872067776383e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.8189894035458565e-12,
+          "max_error_over_tolerance": 1.824463524487904e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.0663730141611218e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.0813294704092868e-12,
+          "max_error_over_tolerance": 7.819350737735668e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 1.0800249583553523e-12,
+          "max_error_over_tolerance": 0.00011207697803818897
+        },
+        "mass_action_candidate": {
+          "max_absolute": 3.325340003357269e-12,
+          "max_error_over_tolerance": 0.0002340493948571605
+        }
+      },
+      "max_abs_residual": 3.259459650968577e-12,
+      "max_residual_over_tolerance": 1.5096634906684411e-05,
+      "pressure_delta_range_Pa": [
+        -11.838369601537124,
+        26.858904117761995
+      ]
+    },
+    "0.5/main": {
+      "status_counts": {
+        "no_confirmed_root": 4,
+        "weak_sensitivity": 20,
+        "ok": 443
+      },
+      "nodes": 467,
+      "input_sha256": {
+        "profiles.npz": "443ba4f3cb4427efadfd7b1a754bec775c78c59b5af8f9eab754eee907eba502",
+        "settings.json": "5bb1090c110becc40a6bf11bd88b33becb2390ea39736f6f1e8537de7e08074a"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 1.734723475976807e-18,
+          "max_error_over_tolerance": 6.424877967032741e-07
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297747e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.0003724375728607883
+        },
+        "direction_source": {
+          "max_absolute": 9.769962616701378e-15,
+          "max_error_over_tolerance": 6.032759031876915e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.2434497875801753e-14,
+          "max_error_over_tolerance": 2.589177495599087e-06
+        },
+        "O_cantera": {
+          "max_absolute": 7.105427357601002e-15,
+          "max_error_over_tolerance": 1.4749978236304124e-06
+        },
+        "H_assembly": {
+          "max_absolute": 1.7763568394002505e-14,
+          "max_error_over_tolerance": 2.617419375582316e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.0658141036401503e-14,
+          "max_error_over_tolerance": 1.8428886693345048e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 1.9895196601282805e-13,
+          "max_error_over_tolerance": 2.574092574613578e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.4210854715202004e-13,
+          "max_error_over_tolerance": 1.5075625920060156e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 5.329070518200751e-15,
+          "max_error_over_tolerance": 1.1157548362139713e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.3167245072054357e-13,
+          "max_error_over_tolerance": 7.394469984775537e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 6.394884621840902e-14,
+          "max_error_over_tolerance": 0.00011299507114109694
+        },
+        "mass_action_candidate": {
+          "max_absolute": 6.750155989720952e-14,
+          "max_error_over_tolerance": 0.00024715801953546947
+        }
+      },
+      "max_abs_residual": 1.6631834798275236e-13,
+      "max_residual_over_tolerance": 8.450224007264085e-06,
+      "pressure_delta_range_Pa": [
+        -11.276224998058751,
+        16.06233595071535
+      ]
+    },
+    "1.0/main": {
+      "status_counts": {
+        "no_confirmed_root": 3,
+        "weak_sensitivity": 13,
+        "ok": 459
+      },
+      "nodes": 475,
+      "input_sha256": {
+        "profiles.npz": "04b815867e1057115e7cd2dd11e326b2a841e29b16527c1e9a4220b3f2522dea",
+        "settings.json": "c85e21dc34accf6e598ae2c9c759efb6480aca74cab856b330c0d280ccb3c021"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 2.891157607334556e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297746e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.0003464952906240409
+        },
+        "direction_source": {
+          "max_absolute": 1.7491563752969341e-13,
+          "max_error_over_tolerance": 7.216775286709391e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.9939605522267811e-13,
+          "max_error_over_tolerance": 2.5319541445752215e-06
+        },
+        "O_cantera": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 1.8369778813932696e-06
+        },
+        "H_assembly": {
+          "max_absolute": 3.0020430585864233e-13,
+          "max_error_over_tolerance": 1.826233872520968e-06
+        },
+        "H_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.4111885542727166e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 3.431921413721284e-12,
+          "max_error_over_tolerance": 2.3965296607552496e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.3642420526593924e-12,
+          "max_error_over_tolerance": 1.7495498846507604e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.2860268576872585e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.3643530749618549e-12,
+          "max_error_over_tolerance": 6.599245077905453e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 1.3642420526593924e-12,
+          "max_error_over_tolerance": 0.0001079139341232367
+        },
+        "mass_action_candidate": {
+          "max_absolute": 2.3305801732931286e-12,
+          "max_error_over_tolerance": 0.0002826376988588039
+        }
+      },
+      "max_abs_residual": 3.657268932144575e-12,
+      "max_residual_over_tolerance": 9.290562418440073e-06,
+      "pressure_delta_range_Pa": [
+        -5.680596777019673,
+        71.3808457274572
+      ]
+    },
+    "1.5/main": {
+      "status_counts": {
+        "no_confirmed_root": 2,
+        "weak_sensitivity": 13,
+        "ok": 517
+      },
+      "nodes": 532,
+      "input_sha256": {
+        "profiles.npz": "14579e5fb1c9d7bfe9b0012c1baee7c2d9b130b33c119ef60830887ab9edc2ed",
+        "settings.json": "94652192d5ab387c308a2e74408878b205b4fda8ea9281b8862f788ff7d72c13"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 5.421010862427522e-20,
+          "max_error_over_tolerance": 2.6283561594501464e-08
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297744e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 0.0003894758413611192
+        },
+        "direction_source": {
+          "max_absolute": 1.4566126083082054e-13,
+          "max_error_over_tolerance": 7.702241094598402e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.871836019518014e-13,
+          "max_error_over_tolerance": 2.2078532971031487e-06
+        },
+        "O_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.957470976610884e-06
+        },
+        "H_assembly": {
+          "max_absolute": 3.2818192607919627e-13,
+          "max_error_over_tolerance": 2.0626135626915467e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.7053025658242404e-13,
+          "max_error_over_tolerance": 2.582165600691926e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 3.240074875066057e-12,
+          "max_error_over_tolerance": 2.233770442772838e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.3642420526593924e-12,
+          "max_error_over_tolerance": 1.8855479207007937e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 1.0386631820518605e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.614985922770984e-12,
+          "max_error_over_tolerance": 6.831004995198272e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 1.6200374375330284e-12,
+          "max_error_over_tolerance": 0.00011361223143697636
+        },
+        "mass_action_candidate": {
+          "max_absolute": 4.661160346586257e-12,
+          "max_error_over_tolerance": 0.00028481118481094746
+        }
+      },
+      "max_abs_residual": 5.18519905831627e-12,
+      "max_residual_over_tolerance": 1.2828516787744566e-05,
+      "pressure_delta_range_Pa": [
+        -10.248073350943741,
+        57.11756441726175
+      ]
+    },
+    "2.5/main": {
+      "status_counts": {
+        "weak_sensitivity": 11,
+        "no_confirmed_root": 6,
+        "ok": 543
+      },
+      "nodes": 560,
+      "input_sha256": {
+        "profiles.npz": "60882b26e0682b6ffde9247dca20402be18fe704b01442a0df30ebc2cbf8a6f9",
+        "settings.json": "2f3a7e8322afc605fc8bffaee15bf7d785a935f7ff864082ec56b5866c0e7ee1"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 2.891157607334556e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297747e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.00033709826802619643
+        },
+        "direction_source": {
+          "max_absolute": 7.918665723138929e-14,
+          "max_error_over_tolerance": 7.465655741504644e-06
+        },
+        "O_assembly": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 2.9052255234754054e-06
+        },
+        "O_cantera": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 1.9243252617981384e-06
+        },
+        "H_assembly": {
+          "max_absolute": 1.4210854715202004e-13,
+          "max_error_over_tolerance": 2.2476089824836267e-06
+        },
+        "H_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.9265972158105877e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 1.5916157281026244e-12,
+          "max_error_over_tolerance": 2.4820627220598704e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 9.094947017729282e-13,
+          "max_error_over_tolerance": 1.548863033320167e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 1.1040565693367206e-05
+        },
+        "archived_source": {
+          "max_absolute": 8.388567618311527e-13,
+          "max_error_over_tolerance": 8.39312076916502e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 8.384404281969182e-13,
+          "max_error_over_tolerance": 0.00010229870142569143
+        },
+        "mass_action_candidate": {
+          "max_absolute": 1.7479351299698465e-12,
+          "max_error_over_tolerance": 0.00025402207008857537
+        }
+      },
+      "max_abs_residual": 1.7492887699347218e-12,
+      "max_residual_over_tolerance": 1.6057433928251396e-05,
+      "pressure_delta_range_Pa": [
+        -5.399002362857573,
+        16.122870640596375
+      ]
+    },
+    "3.0/main": {
+      "status_counts": {
+        "weak_sensitivity": 12,
+        "no_confirmed_root": 5,
+        "ok": 518
+      },
+      "nodes": 535,
+      "input_sha256": {
+        "profiles.npz": "363911892153eecebbc729cc4bbeabc13b9797993a072ae46d42c72bb5d1a473",
+        "settings.json": "1523b08b6580c66aac180dc8bdc7b3969eede8e57a3ee4e17278d294414f91a8"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 1.734723475976807e-18,
+          "max_error_over_tolerance": 2.891157607334556e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297747e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 0.00037650296044900106
+        },
+        "direction_source": {
+          "max_absolute": 4.901634653720066e-14,
+          "max_error_over_tolerance": 7.2698574031084e-06
+        },
+        "O_assembly": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 2.5055851116670885e-06
+        },
+        "O_cantera": {
+          "max_absolute": 4.263256414560601e-14,
+          "max_error_over_tolerance": 1.5483938545490906e-06
+        },
+        "H_assembly": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 2.373053916549874e-06
+        },
+        "H_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.8929482814225939e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 9.094947017729282e-13,
+          "max_error_over_tolerance": 2.34748315725309e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 9.094947017729282e-13,
+          "max_error_over_tolerance": 1.8468689479725236e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 2.842170943040401e-14,
+          "max_error_over_tolerance": 1.0915721887574287e-05
+        },
+        "archived_source": {
+          "max_absolute": 5.765388166878438e-13,
+          "max_error_over_tolerance": 9.369682413392791e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 5.684341886080801e-13,
+          "max_error_over_tolerance": 0.00010745862188578102
+        },
+        "mass_action_candidate": {
+          "max_absolute": 8.881784197001252e-13,
+          "max_error_over_tolerance": 0.00023040585472120455
+        }
+      },
+      "max_abs_residual": 8.887884155592881e-13,
+      "max_residual_over_tolerance": 1.698060079145271e-05,
+      "pressure_delta_range_Pa": [
+        -2.2553823307098355,
+        13.722645557354554
+      ]
+    },
+    "0.5/wider_extra": {
+      "status_counts": {
+        "no_confirmed_root": 27,
+        "weak_sensitivity": 30,
+        "ok": 1650
+      },
+      "nodes": 1707,
+      "input_sha256": {
+        "profiles.npz": "71aa7ba8805e5d0a698ffe2a0c472a61f35a537764ab97dff14f0b4c52e4b79a",
+        "settings.json": "77cdc82110dd5720139970c77729ddb542f7a0f1f6a6a8352c88117935e954b7"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 2.7755575615628914e-17,
+          "max_error_over_tolerance": 6.424900275631629e-07
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297746e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.0003695549550928607
+        },
+        "direction_source": {
+          "max_absolute": 1.1976530878143876e-14,
+          "max_error_over_tolerance": 7.180925418649264e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.7319479184152442e-14,
+          "max_error_over_tolerance": 2.7844896381469895e-06
+        },
+        "O_cantera": {
+          "max_absolute": 7.105427357601002e-15,
+          "max_error_over_tolerance": 2.2527750922387563e-06
+        },
+        "H_assembly": {
+          "max_absolute": 2.4868995751603507e-14,
+          "max_error_over_tolerance": 2.8934620887030433e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.4210854715202004e-14,
+          "max_error_over_tolerance": 2.855213768552207e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 2.7711166694643907e-13,
+          "max_error_over_tolerance": 2.7727490802990872e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 2.5078384388232362e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 5.329070518200751e-15,
+          "max_error_over_tolerance": 1.197282738848661e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.3433698597964394e-13,
+          "max_error_over_tolerance": 9.018439093708737e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 6.661338147750939e-14,
+          "max_error_over_tolerance": 0.00011129953547017641
+        },
+        "mass_action_candidate": {
+          "max_absolute": 7.105427357601002e-14,
+          "max_error_over_tolerance": 0.000264386097077444
+        }
+      },
+      "max_abs_residual": 1.7830875664870405e-13,
+      "max_residual_over_tolerance": 8.86995671533232e-06,
+      "pressure_delta_range_Pa": [
+        -11.504148918116698,
+        16.494326557280147
+      ]
+    },
+    "0.5/wider_velocity": {
+      "status_counts": {
+        "no_confirmed_root": 28,
+        "weak_sensitivity": 49,
+        "ok": 3136
+      },
+      "nodes": 3213,
+      "input_sha256": {
+        "profiles.npz": "167f5cee50e089396548fc4672c926b262322782b71dc9723cabeeb360ce4ccb",
+        "settings.json": "fe842997c7bfd519c0c6ac56a4a85797fd20cc1f0bbfaf73b0516309488e6776"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 2.7755575615628914e-17,
+          "max_error_over_tolerance": 6.424900275631629e-07
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297746e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.00038844233832791995
+        },
+        "direction_source": {
+          "max_absolute": 1.1657341758564144e-14,
+          "max_error_over_tolerance": 8.202330699503333e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.9539925233402755e-14,
+          "max_error_over_tolerance": 3.5267541094724234e-06
+        },
+        "O_cantera": {
+          "max_absolute": 7.105427357601002e-15,
+          "max_error_over_tolerance": 2.05830552132901e-06
+        },
+        "H_assembly": {
+          "max_absolute": 2.1316282072803006e-14,
+          "max_error_over_tolerance": 3.0400257243279693e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.0658141036401503e-14,
+          "max_error_over_tolerance": 2.529155974546445e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 3.126388037344441e-13,
+          "max_error_over_tolerance": 3.4943744151816615e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 1.9684701118417843e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 5.329070518200751e-15,
+          "max_error_over_tolerance": 1.1634977690897587e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.3550272015550036e-13,
+          "max_error_over_tolerance": 8.863103636567384e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 7.016609515630989e-14,
+          "max_error_over_tolerance": 0.00011286881601315268
+        },
+        "mass_action_candidate": {
+          "max_absolute": 7.460698725481052e-14,
+          "max_error_over_tolerance": 0.00028805968561453743
+        }
+      },
+      "max_abs_residual": 2.1602858391034374e-13,
+      "max_residual_over_tolerance": 8.790650162982694e-06,
+      "pressure_delta_range_Pa": [
+        -11.553564935806207,
+        16.59354959380289
+      ]
+    },
+    "0.7/wider_extra": {
+      "status_counts": {
+        "weak_sensitivity": 31,
+        "no_confirmed_root": 5,
+        "ok": 1658
+      },
+      "nodes": 1694,
+      "input_sha256": {
+        "profiles.npz": "059426059fa99b0f88dce33d19952d79c854d0e41d848ede8f3c08e6b11ec277",
+        "settings.json": "fa16def53a94ac1a7b2be238e1a39feca0dcffa3baecebaadcc86c618416c580"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 1.3877787807814457e-17,
+          "max_error_over_tolerance": 1.084201325453219e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297746e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.0003738532415006191
+        },
+        "direction_source": {
+          "max_absolute": 8.881784197001252e-14,
+          "max_error_over_tolerance": 8.4616897070908e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.2256862191861728e-13,
+          "max_error_over_tolerance": 2.806314872344083e-06
+        },
+        "O_cantera": {
+          "max_absolute": 2.842170943040401e-14,
+          "max_error_over_tolerance": 1.6966105589424958e-06
+        },
+        "H_assembly": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 2.855237009974396e-06
+        },
+        "H_cantera": {
+          "max_absolute": 4.263256414560601e-14,
+          "max_error_over_tolerance": 1.9836391833311017e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 2.0747847884194925e-12,
+          "max_error_over_tolerance": 2.7676633887854862e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 4.547473508864641e-13,
+          "max_error_over_tolerance": 1.9672496002143276e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 2.842170943040401e-14,
+          "max_error_over_tolerance": 1.52331768028358e-05
+        },
+        "archived_source": {
+          "max_absolute": 6.870060076380469e-13,
+          "max_error_over_tolerance": 7.20093950636784e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 3.197442310920451e-13,
+          "max_error_over_tolerance": 0.00010814630290232423
+        },
+        "mass_action_candidate": {
+          "max_absolute": 5.897504706808832e-13,
+          "max_error_over_tolerance": 0.00028522826519137895
+        }
+      },
+      "max_abs_residual": 1.1659631593552433e-12,
+      "max_residual_over_tolerance": 7.961165513789256e-06,
+      "pressure_delta_range_Pa": [
+        -14.379759183575516,
+        44.45645477849757
+      ]
+    },
+    "1.5/wider_extra": {
+      "status_counts": {
+        "no_confirmed_root": 3,
+        "weak_sensitivity": 20,
+        "ok": 1942
+      },
+      "nodes": 1965,
+      "input_sha256": {
+        "profiles.npz": "8665ae87b173209093ec086bd6a87b6de3ba0252f8b24e446dd8f9f7a73f995b",
+        "settings.json": "59f921a877c0b38c564505ee031ba511b825dd9ef54cdd81fbd30a9a79fbf8c0"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 2.891193746654067e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297746e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 0.0004285375903756979
+        },
+        "direction_source": {
+          "max_absolute": 1.8118839761882555e-13,
+          "max_error_over_tolerance": 7.463346791848858e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.963984530561902e-13,
+          "max_error_over_tolerance": 3.2322276951150698e-06
+        },
+        "O_cantera": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 1.9717415785303565e-06
+        },
+        "H_assembly": {
+          "max_absolute": 3.979039320256561e-13,
+          "max_error_over_tolerance": 2.305290660201211e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.7053025658242404e-13,
+          "max_error_over_tolerance": 2.4400869084077054e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 3.517186542012496e-12,
+          "max_error_over_tolerance": 2.8847843812786568e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.8189894035458565e-12,
+          "max_error_over_tolerance": 2.4791007707314546e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 1.086083922882765e-05
+        },
+        "archived_source": {
+          "max_absolute": 2.4283353106113736e-12,
+          "max_error_over_tolerance": 7.61779712704605e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 2.3874235921539366e-12,
+          "max_error_over_tolerance": 0.00011011998754907352
+        },
+        "mass_action_candidate": {
+          "max_absolute": 4.718003765447065e-12,
+          "max_error_over_tolerance": 0.0002851642165122939
+        }
+      },
+      "max_abs_residual": 5.193786373203224e-12,
+      "max_residual_over_tolerance": 1.3000512786074896e-05,
+      "pressure_delta_range_Pa": [
+        -10.573316468507983,
+        57.302349943929585
+      ]
+    },
+    "2.0/wider_extra": {
+      "status_counts": {
+        "no_confirmed_root": 3,
+        "weak_sensitivity": 21,
+        "ok": 2021
+      },
+      "nodes": 2045,
+      "input_sha256": {
+        "profiles.npz": "07804d621dc9d3886a3f230604befca5777b12d7271eeb8dbacad3e451144708",
+        "settings.json": "365e16c998775c8f57e3f6290d47704092139e13e437f03e16b6e4e4584afe65"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 2.7755575615628914e-17,
+          "max_error_over_tolerance": 2.891193746654067e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297747e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 0.00039225734051562597
+        },
+        "direction_source": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 7.787807491776214e-06
+        },
+        "O_assembly": {
+          "max_absolute": 1.4210854715202004e-13,
+          "max_error_over_tolerance": 3.4064422032210917e-06
+        },
+        "O_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 1.9033332117250822e-06
+        },
+        "H_assembly": {
+          "max_absolute": 2.0577983761427276e-13,
+          "max_error_over_tolerance": 2.432335622545763e-06
+        },
+        "H_cantera": {
+          "max_absolute": 1.7053025658242404e-13,
+          "max_error_over_tolerance": 2.740608317709123e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 2.2737367544323206e-12,
+          "max_error_over_tolerance": 3.1483358840625357e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.8189894035458565e-12,
+          "max_error_over_tolerance": 2.0085888582957197e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 1.1558829570702373e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.6799929503097388e-12,
+          "max_error_over_tolerance": 8.66245315991275e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 1.7053025658242404e-12,
+          "max_error_over_tolerance": 0.0001122202482918935
+        },
+        "mass_action_candidate": {
+          "max_absolute": 3.268496584496461e-12,
+          "max_error_over_tolerance": 0.00023577194017050386
+        }
+      },
+      "max_abs_residual": 3.4424974264431196e-12,
+      "max_residual_over_tolerance": 1.558973934451844e-05,
+      "pressure_delta_range_Pa": [
+        -11.903704280470265,
+        26.904636862193
+      ]
+    },
+    "2.5/wider_extra": {
+      "status_counts": {
+        "no_confirmed_root": 2,
+        "weak_sensitivity": 22,
+        "ok": 2032
+      },
+      "nodes": 2056,
+      "input_sha256": {
+        "profiles.npz": "29659f1cbe0db001042dc6cbb326ae5364fdbac89e24102ca8480ee6f0b4a4e3",
+        "settings.json": "15492153394078795786719f662ed10beab4bc1038817516ec10d58398fbafd0"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 2.7755575615628914e-17,
+          "max_error_over_tolerance": 1.2849797576773766e-06
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297744e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 6.938893903907228e-18,
+          "max_error_over_tolerance": 0.0003928644544375099
+        },
+        "direction_source": {
+          "max_absolute": 7.486177476534461e-14,
+          "max_error_over_tolerance": 7.820713787206099e-06
+        },
+        "O_assembly": {
+          "max_absolute": 7.105427357601002e-14,
+          "max_error_over_tolerance": 3.214055282018983e-06
+        },
+        "O_cantera": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 2.009299049561839e-06
+        },
+        "H_assembly": {
+          "max_absolute": 1.4210854715202004e-13,
+          "max_error_over_tolerance": 2.293483021158301e-06
+        },
+        "H_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 2.5102008283762298e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 1.3642420526593924e-12,
+          "max_error_over_tolerance": 2.8890920907644196e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 1.1368683772161603e-12,
+          "max_error_over_tolerance": 1.908261086392496e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 1.291128226604162e-05
+        },
+        "archived_source": {
+          "max_absolute": 1.0396336569407083e-12,
+          "max_error_over_tolerance": 9.257481019650434e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 1.0089706847793423e-12,
+          "max_error_over_tolerance": 0.00012811159344252226
+        },
+        "mass_action_candidate": {
+          "max_absolute": 1.7337242752546445e-12,
+          "max_error_over_tolerance": 0.0002649259262614688
+        }
+      },
+      "max_abs_residual": 1.7452845402611897e-12,
+      "max_residual_over_tolerance": 1.6260960381008362e-05,
+      "pressure_delta_range_Pa": [
+        -5.400295202809502,
+        16.305469296858064
+      ]
+    },
+    "3.0/wider_extra": {
+      "status_counts": {
+        "no_confirmed_root": 2,
+        "weak_sensitivity": 30,
+        "ok": 1864
+      },
+      "nodes": 1896,
+      "input_sha256": {
+        "profiles.npz": "14a424347a197c61210c367b2aae089e086f4a415710770afa170971bc0702b6",
+        "settings.json": "b49c97761f991874dcd00a7c065dd0aee1321bee8180e05a9a544329a8158568"
+      },
+      "source_checks": {
+        "peak_alignment": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 6.424889864932868e-07
+        },
+        "detailed_pressure": {
+          "max_absolute": 5.820766091346741e-11,
+          "max_error_over_tolerance": 5.738985547297747e-06
+        },
+        "concentration_round_trip": {
+          "max_absolute": 3.469446951953614e-18,
+          "max_error_over_tolerance": 0.00037062042369345245
+        },
+        "direction_source": {
+          "max_absolute": 4.263256414560601e-14,
+          "max_error_over_tolerance": 7.982197387852924e-06
+        },
+        "O_assembly": {
+          "max_absolute": 5.684341886080802e-14,
+          "max_error_over_tolerance": 2.6127294717740728e-06
+        },
+        "O_cantera": {
+          "max_absolute": 4.263256414560601e-14,
+          "max_error_over_tolerance": 1.961017711401408e-06
+        },
+        "H_assembly": {
+          "max_absolute": 1.1368683772161603e-13,
+          "max_error_over_tolerance": 2.256192436512613e-06
+        },
+        "H_cantera": {
+          "max_absolute": 8.526512829121202e-14,
+          "max_error_over_tolerance": 2.1825725729063965e-06
+        },
+        "N_assembly": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "N_cantera": {
+          "max_absolute": 0,
+          "max_error_over_tolerance": 0
+        },
+        "mass_assembly": {
+          "max_absolute": 1.1368683772161603e-12,
+          "max_error_over_tolerance": 2.395415764280413e-06
+        },
+        "mass_cantera": {
+          "max_absolute": 6.821210263296962e-13,
+          "max_error_over_tolerance": 1.9022755234601363e-06
+        },
+        "mass_action_detailed": {
+          "max_absolute": 4.263256414560601e-14,
+          "max_error_over_tolerance": 1.2606823730097676e-05
+        },
+        "archived_source": {
+          "max_absolute": 5.120348589571222e-13,
+          "max_error_over_tolerance": 9.012401202538475e-05
+        },
+        "archived_direction_rates": {
+          "max_absolute": 4.973799150320701e-13,
+          "max_error_over_tolerance": 0.00011022112699490106
+        },
+        "mass_action_candidate": {
+          "max_absolute": 1.0516032489249483e-12,
+          "max_error_over_tolerance": 0.00028518238420737596
+        }
+      },
+      "max_abs_residual": 1.0557587519065964e-12,
+      "max_residual_over_tolerance": 1.737922044870239e-05,
+      "pressure_delta_range_Pa": [
+        -2.252561068162322,
+        13.86132480528613
+      ]
+    }
+  },
+  "scalar_pilot": {
+    "status": "passed",
+    "nodes": 440,
+    "saved_yaml_sha256": "d70820f49468368fb0a2de42d01aa88ec0667712a78d659bc905d23cc724cf40",
+    "scalar_status_counts": {
+      "O": {
+        "weak_sensitivity": 13,
+        "ok": 427
+      },
+      "OH": {
+        "weak_sensitivity": 6,
+        "ok": 434
+      },
+      "HO2": {
+        "ok": 436,
+        "weak_sensitivity": 4
+      }
+    },
+    "max_error_over_peak": 0.0,
+    "scalar_checks": {
+      "source_directions": {
+        "max_absolute": 6.644684802381562e-14,
+        "max_error_over_tolerance": 5.339494956409669e-06
+      },
+      "source_pairs": {
+        "max_absolute": 1.509903313490213e-14,
+        "max_error_over_tolerance": 4.046797833708827e-06
+      },
+      "O_directions": {
+        "max_absolute": 7.016609515630989e-14,
+        "max_error_over_tolerance": 1.8876258077164815e-06
+      },
+      "O_pairs": {
+        "max_absolute": 2.1316282072803006e-14,
+        "max_error_over_tolerance": 1.3985032694544287e-06
+      },
+      "H_directions": {
+        "max_absolute": 1.0302869668521453e-13,
+        "max_error_over_tolerance": 1.96171318284197e-06
+      },
+      "H_pairs": {
+        "max_absolute": 3.164135620181696e-14,
+        "max_error_over_tolerance": 1.4181101227622461e-06
+      },
+      "N_directions": {
+        "max_absolute": 0.0,
+        "max_error_over_tolerance": 0.0
+      },
+      "N_pairs": {
+        "max_absolute": 0.0,
+        "max_error_over_tolerance": 0.0
+      },
+      "mass_directions": {
+        "max_absolute": 1.2221335055073723e-12,
+        "max_error_over_tolerance": 1.8808549479422253e-06
+      },
+      "mass_pairs": {
+        "max_absolute": 3.532684551805886e-13,
+        "max_error_over_tolerance": 1.2761495411041414e-06
+      },
+      "mass_action_max_absolute": 2.984279490192421e-13,
+      "mass_action_max_error_over_tolerance": 0.00010783389088623994,
+      "polynomial_max_absolute": 6.128153540174708e-13,
+      "polynomial_max_error_over_tolerance": 4.30011656817363e-05
+    }
+  },
+  "pilot_passed": true
+}

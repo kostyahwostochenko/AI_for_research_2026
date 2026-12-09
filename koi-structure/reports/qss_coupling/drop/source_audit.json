@@ -1,0 +1,108 @@
+{
+  "peak_alignment": {
+    "max_absolute": 2.7755575615628914e-17,
+    "max_error_over_tolerance": 2.891193746654067e-06
+  },
+  "detailed_pressure": {
+    "max_absolute": 5.820766091346741e-11,
+    "max_error_over_tolerance": 5.738985547297747e-06
+  },
+  "concentration_round_trip": {
+    "max_absolute": 6.938893903907228e-18,
+    "max_error_over_tolerance": 0.0003794840587005275
+  },
+  "direction_source": {
+    "max_absolute": 5.329070518200751e-15,
+    "max_error_over_tolerance": 7.3352504159118345e-06
+  },
+  "O_assembly": {
+    "max_absolute": 8.881784197001252e-15,
+    "max_error_over_tolerance": 2.1662278551512636e-06
+  },
+  "O_cantera": {
+    "max_absolute": 7.105427357601002e-15,
+    "max_error_over_tolerance": 2.176424804706012e-06
+  },
+  "H_assembly": {
+    "max_absolute": 5.329070518200751e-15,
+    "max_error_over_tolerance": 1.6299687595500582e-06
+  },
+  "H_cantera": {
+    "max_absolute": 7.105427357601002e-15,
+    "max_error_over_tolerance": 2.269349498153495e-06
+  },
+  "N_assembly": {
+    "max_absolute": 0,
+    "max_error_over_tolerance": 0
+  },
+  "N_cantera": {
+    "max_absolute": 0,
+    "max_error_over_tolerance": 0
+  },
+  "mass_assembly": {
+    "max_absolute": 1.4210854715202004e-13,
+    "max_error_over_tolerance": 1.9030122771261715e-06
+  },
+  "mass_cantera": {
+    "max_absolute": 1.1368683772161603e-13,
+    "max_error_over_tolerance": 1.9440101767334776e-06
+  },
+  "delta_HO2_source": {
+    "max_absolute": 2.67841304690819e-15,
+    "max_error_over_tolerance": 4.256088104484966e-06
+  },
+  "feedback_sources": {
+    "peak_alignment": {
+      "max_absolute": 2.7755575615628914e-17,
+      "max_error_over_tolerance": 2.891193746654067e-06
+    },
+    "detailed_pressure": {
+      "max_absolute": 5.820766091346741e-11,
+      "max_error_over_tolerance": 5.738985547297747e-06
+    },
+    "concentration_round_trip": {
+      "max_absolute": 6.938893903907228e-18,
+      "max_error_over_tolerance": 0.0003898708416800162
+    },
+    "direction_source": {
+      "max_absolute": 4.246603069191224e-15,
+      "max_error_over_tolerance": 6.623621408352644e-06
+    },
+    "O_assembly": {
+      "max_absolute": 8.881784197001252e-15,
+      "max_error_over_tolerance": 1.976572852166174e-06
+    },
+    "O_cantera": {
+      "max_absolute": 6.217248937900877e-15,
+      "max_error_over_tolerance": 2.5884119527359e-06
+    },
+    "H_assembly": {
+      "max_absolute": 7.105427357601002e-15,
+      "max_error_over_tolerance": 2.0052410556272815e-06
+    },
+    "H_cantera": {
+      "max_absolute": 7.105427357601002e-15,
+      "max_error_over_tolerance": 3.3909947403280044e-06
+    },
+    "N_assembly": {
+      "max_absolute": 0,
+      "max_error_over_tolerance": 0
+    },
+    "N_cantera": {
+      "max_absolute": 0,
+      "max_error_over_tolerance": 0
+    },
+    "mass_assembly": {
+      "max_absolute": 1.4210854715202004e-13,
+      "max_error_over_tolerance": 1.8978817204443258e-06
+    },
+    "mass_cantera": {
+      "max_absolute": 1.1368683772161603e-13,
+      "max_error_over_tolerance": 2.7024437650964677e-06
+    },
+    "delta_feedback_source": {
+      "max_absolute": 2.3314683517128287e-15,
+      "max_error_over_tolerance": 6.062965659002702e-06
+    }
+  }
+}

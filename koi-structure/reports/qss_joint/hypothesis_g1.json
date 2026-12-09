@@ -1,0 +1,201 @@
+{
+  "verdict": "supported",
+  "checks": [
+    {
+      "phi": 1.5,
+      "zone": "preheat",
+      "threshold_pp": 10.0,
+      "variants": [
+        {
+          "case": "main",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 46.84367748603937,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": 37.87240180476863,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": 28.40840231705927,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 47.132918329476695,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": 37.903681748744106,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": 28.2917324967228,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "phi": 1.5,
+      "zone": "products_25mm",
+      "threshold_pp": 0.2,
+      "variants": [
+        {
+          "case": "main",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 4.59613148461116e-05,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": -0.0008752995322604817,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": -0.0011786716422152316,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 2.8218627309881117e-05,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": -0.0008863340783535345,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": -0.0012164138996986484,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "phi": 2.0,
+      "zone": "preheat",
+      "threshold_pp": 10.0,
+      "variants": [
+        {
+          "case": "main",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 41.20422800700335,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": 33.05156724211295,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": 24.579095646476134,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 41.59646147014965,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": 33.16169516025316,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": 24.517433284297056,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "phi": 2.0,
+      "zone": "products_25mm",
+      "threshold_pp": 0.2,
+      "variants": [
+        {
+          "case": "main",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 0.000612094630131288,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": 0.0004958898717356344,
+          "passed": true
+        },
+        {
+          "case": "main",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": -0.0015701795890242232,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.05,
+          "status": "ok",
+          "delta_E_pp": 0.0006071216660267498,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.1,
+          "status": "ok",
+          "delta_E_pp": 0.0004942263737938088,
+          "passed": true
+        },
+        {
+          "case": "wider_extra",
+          "level": 0.2,
+          "status": "ok",
+          "delta_E_pp": -0.0016366257830463804,
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

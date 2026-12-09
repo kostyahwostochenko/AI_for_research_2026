@@ -1,0 +1,9 @@
+{
+  "independent_quadratures": 648,
+  "max_quadrature_difference_pp": 2.842170943040401e-14,
+  "audited_pair_and_joint_archives": 9,
+  "verified_g2_variants": 12,
+  "source_states": 2135,
+  "source_rows": 42700,
+  "max_source_closure": 2.67841304690819e-15
+}
