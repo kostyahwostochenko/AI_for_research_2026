@@ -1,0 +1,56 @@
+{
+  "worker_id": "w04",
+  "findings": [
+    {
+      "paper_title": "Comprehensive H₂/O₂ kinetic model for high-pressure combustion",
+      "paper_url": "https://doi.org/10.1002/kin.20603",
+      "answer": "Burke et al. provide a detailed-kinetics benchmark for radical concentrations. They do not test a quasi-steady-state approximation (QSSA) or establish its temperature limits. Figure 30 compares measured and calculated H, O, and OH mole fractions across a burner-stabilized flame containing 39.7% H₂, 10.3% O₂, and 50.0% Ar (equivalence ratio φ ≈ 1.93, calculated from the composition). The manuscript gives conflicting pressures for this flame: 0.047 atm in the caption and 0.47 atm in the discussion. Figure 12b provides an independent time-resolved OH benchmark at 2590 K and 1.075 atm in 0.4% H₂, 0.4% O₂, balance Ar (φ = 0.50).",
+      "solution_summary": "Figure 30 compares the updated mechanism, its Li et al. (2004) predecessor, and measurements at matched positions. Lowering the prescribed temperature profile by 10% changed the predictions more than the tested kinetic or transport perturbations. This limits how confidently discrepancies with measurements can be attributed to radical reconstruction. The authors also identify uncertain HO₂ formation and consumption rates at high pressure and low temperature. Their approximately 15% figure concerns laminar burning velocity.",
+      "quotes": [
+        {
+          "text": "Predictions of the present model and Li et al. [12] are indistinguishable except for OH mole fraction.",
+          "why": "Identifies the one plotted species for which the two detailed mechanisms can be distinguished.",
+          "locator": "Figure 30 caption, accepted manuscript"
+        }
+      ],
+      "evidence_url": "https://burke.me.columbia.edu/sites/burke.me.columbia.edu/files/content/Burke_et_al-H2_Model_Revised_Manuscript_Submitted_7-25-11.pdf",
+      "access": "Full accepted manuscript and supplementary figures hosted by the corresponding author's group.",
+      "input_title": "Comprehensive H<sub>2</sub> /O<sub>2</sub> kinetic model for high‐pressure combustion",
+      "id": 1
+    },
+    {
+      "paper_title": "Recent advances in understanding of flammability characteristics of hydrogen",
+      "paper_url": "https://doi.org/10.1016/j.pecs.2013.10.002",
+      "answer": "Each radical's production and consumption times must both be short compared with the shortest local time for accumulation, convection, or diffusion (§3.3, Eq. 3). Above ignition crossover, O and OH satisfy this criterion when k₂f[H₂] and k₃f[H₂], respectively, greatly exceed k₁f[O₂]. The inverse ratios measure the size of the neglected terms and grow as the mixture becomes leaner. HO₂ accumulates during above-crossover ignition. Sufficiently below crossover, it reaches QSS after initial buildup, while H₂O₂ continues to accumulate (§§5.1–5.2). Representative ignition crossover temperatures are about 950 K at 1 atm and 1250 K at 20 atm. Third-body composition also affects crossover (Eq. 31).",
+      "solution_summary": "Solve the coupled OH and HO₂ balances together, then recover O algebraically. The authors report convergence within five iterations (§3.4.2, Eqs. 9, 11, 14). Near the lean limit at φ = 0.28, 1 atm, and 300 K fresh-gas temperature, radicals are confined to a thin hot layer. Diffusion smooths the abrupt crossover predicted by QSSA. The profile comparison there tests H directly (Fig. 17). In counterflow diffusion flames, imposing both O and OH balances gives about 20% error in critical ignition or extinction strain rate (§3.4).",
+      "quotes": [
+        {
+          "text": "especially as the mixture becomes leaner",
+          "why": "Qualifies the reported loss of O and OH accuracy during above-crossover ignition.",
+          "locator": "Section 3.4, discussion preceding the four-step reduction"
+        }
+      ],
+      "evidence_url": "https://www.academia.edu/8835401/Recent_advances_in_understanding_of_flammability_characteristics_of_hydrogen",
+      "access": "Full journal text available in a public copy. Title, authors, and abstract verified against the publisher.",
+      "input_title": "Recent advances in understanding of flammability characteristics of hydrogen",
+      "id": 4
+    },
+    {
+      "paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2012.09.014",
+      "answer": "The four-step model retains H, HO₂, and H₂O₂ and reconstructs O and OH. In stoichiometric H₂–air initially at 800 K and 1 atm, HO₂ participates in initial radical buildup. Only during the second induction stage can HO₂ be put in QSS while H₂O₂ is retained (Fig. 3 plots H). Above crossover, ignition instead requires retaining HO₂. Just below crossover both peroxide species can depart from QSS, favoring the four-step model (§§3–5). For premixed flames initially at 300 K, the authors attribute near-stoichiometric, lower-pressure discrepancies in laminar burning velocity mainly to O and OH QSSA (Fig. 2).",
+      "solution_summary": "Starting from 12 skeletal steps, solve the coupled O and OH balances by obtaining OH from a quadratic and substituting it into the O expression (§2, Eqs. 4–6). The hybrid three-step model selects its low-temperature rates when H production and consumption nearly balance (§4.2). Figure 5 gives direct concentration evidence against 21-step chemistry: peak radical concentrations differ by about 20% in a stoichiometric H₂–air detonation, initially at 1 atm and 300 K. The authors attribute this to O and OH QSSA and give no separate percentage for each radical. The 25–30% near-crossover discrepancy in Fig. 4 measures hybrid-model ignition delay.",
+      "quotes": [
+        {
+          "text": "Errors in peak radical concentrations in Fig. 5 are on the order of 20%",
+          "why": "Directly identifies the measured quantity and the scale of the discrepancy.",
+          "locator": "Section 5, paragraph discussing Figure 5"
+        }
+      ],
+      "evidence_url": "https://e-archivo.uc3m.es/bitstreams/f30546cb-342b-4bb7-a289-18c0d70015f5/download",
+      "access": "Full paper in the Universidad Carlos III de Madrid institutional repository.",
+      "input_title": "Four-step and three-step systematically reduced chemistry for wide-range H2–air combustion problems",
+      "id": 10
+    }
+  ]
+}

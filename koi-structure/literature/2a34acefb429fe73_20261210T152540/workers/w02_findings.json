@@ -1,0 +1,66 @@
+{
+  "worker_id": "w02",
+  "findings": [
+    {
+      "paper_title": "One-step reduced kinetics for lean hydrogen–air deflagration",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2008.10.009",
+      "answer": "The authors test each radical by comparing its transport rate with its separate chemical production and consumption rates. In planar premixed H₂–air at 1 atm and unburned temperature 300 K, transport is negligible across the controlling reaction zone for H, O, OH and HO₂ at equivalence ratio φ = 0.3. At φ = 0.5 this still holds for O, OH and HO₂, while H transport becomes appreciable (Fig. 5). The thin reactive layer lies between crossover temperature Tc and burned-gas temperature. Near Tc, diffusion smooths the abrupt cutoff that the algebraic balances predict for O, OH and H. HO₂ remains finite at crossover. The calculated lean-limit crossover is 1080 K at φ = 0.251, 1 atm and 300 K inlet, and 1380 K at φ = 0.279, 10 atm and 580 K inlet. These are condition-specific planar flame limits (§§4–5, Fig. 6).",
+      "solution_summary": "Figures 3–4 compare transported radical profiles from seven-step and detailed San Diego chemistry. At φ = 0.3 the seven-step mechanism overpredicts O, underpredicts OH and makes OH decay too rapidly downstream. It also overpredicts HO₂ at its peak and farther upstream, where depletion of H and OH makes 2HO₂ → H₂O₂ + O₂ important. These discrepancies already occur before imposing algebraic balances. Adding O + H₂O ⇌ 2OH improves O and OH profiles. Appendix A separates the closure error by solving the coupled balances (A.6)–(A.11) using temperature and major-species profiles from the eight-step calculation, then comparing reconstructed and transported radical mole fractions at φ = 0.3 (Fig. A.2). Agreement is reported graphically. The roughly 50% peak overprediction at φ = 0.35 in Fig. 2 applies specifically to H.",
+      "quotes": [
+        {
+          "text": "The corresponding transport rates of O, OH and HO2 are still negligible",
+          "why": "Identifies the three radicals that retain chemical balance at φ = 0.5.",
+          "locator": "§3, p. 988, discussion of Fig. 5"
+        },
+        {
+          "text": "a smooth corner-layer profile replaces the abrupt change",
+          "why": "Diffusion changes the local profile at crossover.",
+          "locator": "§8, p. 993, discussion of Fig. 2."
+        }
+      ],
+      "evidence_url": "https://oa.upm.es/1970/1/INVE_2008_MEM_53172.pdf",
+      "access": "Full published article in the Universidad Politécnica de Madrid repository.",
+      "input_title": "One-step reduced kinetics for lean hydrogen–air deflagration",
+      "id": 9
+    },
+    {
+      "paper_title": "A criterion based on computational singular perturbation for the identification of quasi steady state species: A reduced mechanism for methane oxidation with NO chemistry",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2008.04.025",
+      "answer": "A fast chemical timescale can arise because a reversible reaction approaches partial equilibrium. Lu and Law use computational singular perturbation to distinguish that case from one in which a species can be eliminated through its own quasi-steady balance. This distinction changed the treatment of atomic O: the authors retained O as a dynamic species in their reduced methane mechanism, reversing its assignment in the earlier augmented reduced mechanism. The application establishes no temperature, equivalence-ratio or flame-region boundary for O, OH or HO₂ in H₂–air.",
+      "solution_summary": "The authors first reduce GRI-Mech 3.0 using a directed relation graph, then select quasi-steady species and solve their concentrations analytically. The introduction identifies the quasi-steady-state graph method for solving interdependent algebraic balances. The resulting methane oxidation mechanism has 19 species and 15 lumped steps. Validation covers stirred reactors, autoignition and premixed and nonpremixed flames. The abstract reports a worst-case error below 10%, and the mechanism-validation preview identifies ignition delay as the observable in Fig. 3. The accessible evidence gives no corresponding bound on reconstructed O, OH or HO₂ concentrations.",
+      "quotes": [
+        {
+          "text": "effectively excludes the PE-induced fast species from being selected as QSS",
+          "why": "States the distinction that governs selection of species for algebraic elimination.",
+          "locator": "Concluding remarks, publisher article preview"
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0010218008002009",
+      "access": "Publisher abstract, introduction, mechanism-validation excerpt and concluding-remarks excerpt. Full article access was unavailable.",
+      "input_title": "A criterion based on computational singular perturbation for the identification of quasi steady state species: A reduced mechanism for methane oxidation with NO chemistry",
+      "id": 2
+    },
+    {
+      "paper_title": "An explicit reduced mechanism for H₂–air combustion",
+      "paper_url": "https://doi.org/10.1016/j.proci.2010.05.002",
+      "answer": "The three-step model solves O and OH algebraically and evolves HO₂. O and OH approach steady state in the reaction layers of established premixed and nonpremixed flames once a substantial radical pool has formed. During early chain branching above crossover, HO₂ is out of balance and imposing steady state on O and OH predicts ignition too early in lean and stoichiometric mixtures. Figure 3 tests isobaric autoignition at 1200 K/1 atm, 1500 K/10 atm and 1800 K/50 atm. The error increases toward leaner mixtures. In rich mixtures the authors derive a kinetic criterion: both k₂f[H₂] and k₃f[H₂] must greatly exceed k₁f[O₂] for O and OH to relax rapidly relative to branching. Thus composition and temperature enter through competing reaction rates (§4).",
+      "solution_summary": "The authors solve the coupled O and OH production balances explicitly (§2). For induction, they retain the coupling among H, O and OH in a linearized system and use its positive eigenvalue to correct the radical growth rate (§4, Fig. 5). Their local switch evaluates |P−C|/P for HO₂ production P and consumption C. A threshold of 0.05 distinguishes substantial imbalance and activates the correction (§5). At 1200 K and 1 atm the uncorrected model ignites a transient H₂–air mixing layer too early and too far toward the air side compared with the 21-step San Diego mechanism (Fig. 4). The 0.05 threshold measures a rate imbalance. Figures 3–5 validate induction time, ignition location and radical growth rate without giving a percentage error for individual reconstructed radical concentrations.",
+      "quotes": [
+        {
+          "text": "in the initial period of radical branching",
+          "why": "Identifies when the O and OH closures cause ignition-delay error.",
+          "locator": "Author manuscript, §4, discussion of Figs. 3–4"
+        },
+        {
+          "text": "when a sufficient radical pool has formed",
+          "why": "States the local condition under which the authors recover accurate O and OH steady-state balances.",
+          "locator": "Author manuscript, §4, discussion of the premixed and nonpremixed reaction layers"
+        }
+      ],
+      "evidence_url": "https://files01.core.ac.uk/download/pdf/29403075.pdf",
+      "access": "Full author manuscript from Universidad Carlos III de Madrid via CORE. Section and figure locators refer to that version.",
+      "input_title": "An explicit reduced mechanism for H 2 –air combustion",
+      "id": 11
+    }
+  ]
+}

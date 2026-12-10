@@ -1,0 +1,94 @@
+{
+  "run_id": "2a34acefb429fe73_20261210T152540",
+  "query_hash": "2a34acefb429fe73",
+  "question": "What criteria justify the quasi-steady-state approximation for the radicals O, OH, and HO₂ when reducing hydrogen combustion mechanisms? Over which temperature ranges, in which flame regions, and at which mixture compositions does this approximation lose accuracy? What methods can account for coupling among the quasi-steady-state radical balances and quantify errors in the reconstructed radical concentrations?",
+  "created_at": "2026-12-10T15:25:40Z",
+  "status": "staged",
+  "count": 12,
+  "papers": [
+    {
+      "title": "Comprehensive H<sub>2</sub> /O<sub>2</sub> kinetic model for high‐pressure combustion",
+      "url": "https://doi.org/10.1002/kin.20603",
+      "authors": "Michael P. Burke, Marcos Chaos, Yiguang Ju, Frederick L. Dryer, Stephen J. Klippenstein",
+      "year": 2012,
+      "abstract": "Abstract An updated H 2 /O 2 kinetic model based on that of Li et al. ( Int J Chem Kinet 36, 2004, 566–575) is presented and tested against a wide range of combustion targets. The primary motivations of the model revision are to incorporate recent improvements in rate constant treatment and resolve discrepancies between experimental data and predictions using recently published kinetic models in dilute, high‐pressure flames. Attempts are made to identify major remaining sources of uncertainties, in both the reaction rate parameters and the assumptions of the kinetic model, affecting predictions of relevant combustion behavior. With regard to model parameters, present uncertainties in the temperature and pressure dependence of rate constants for HO 2 formation and consumption reactions are demonstrated to substantially affect predictive capabilities at high‐pressure, low‐temperature conditions. With regard to model assumptions, calculations are performed to investigate several reactions/processes that have not received much attention previously. Results from ab initio calculations and modeling studies imply that inclusion of H + HO 2 = H 2 O + O in the kinetic model might be warranted, though further studies are necessary to ascertain its role in combustion modeling. In addition, it appears that characterization of nonlinear bath‐gas mixture rule behavior for H + O 2 (+ M) = HO 2 (+ M) in multicomponent bath gases might be necessary to predict high‐pressure flame speeds within ∼15%. The updated model is tested against all of the previous validation targets considered by Li et al. as well as new targets from a number of recent studies. Special attention is devoted to establishing a context for evaluating model performance against experimental data by careful consideration of uncertainties in measurements, initial conditions, and physical model assumptions. For example, ignition delay times in shock tubes are shown to be sensitive to potential impurity effects, which have been suggested to accelerate early radical pool growth in shock tube speciation studies. In addition, speciation predictions in burner‐stabilized flames are found to be more sensitive to uncertainties in experimental boundary conditions than to uncertainties in kinetics and transport. Predictions using the present model adequately reproduce previous validation targets and show substantially improved agreement against recent high‐pressure flame speed and shock tube speciation measurements. Comparisons of predictions of several other kinetic models with the experimental data for nearly the entire validation set used here are also provided in the Supporting Information. © 2011 Wiley Periodicals, Inc. Int J Chem Kinet 44: 444–474, 2012"
+    },
+    {
+      "title": "A criterion based on computational singular perturbation for the identification of quasi steady state species: A reduced mechanism for methane oxidation with NO chemistry",
+      "url": "https://doi.org/10.1016/j.combustflame.2008.04.025",
+      "authors": "Tianfeng Lu, Chung K. Law",
+      "year": 2008,
+      "abstract": ""
+    },
+    {
+      "title": "The CSP method for simplifying kinetics",
+      "url": "https://doi.org/10.1002/kin.550260408",
+      "authors": "S. H. Lam, D. A. Goussis",
+      "year": 1994,
+      "abstract": "Abstract The Computational Singular Perturbation (CSP) method of simplified kinetics modeling is presented with emphasis on its comparative merits versus conventional methodologies. A new “refinement” procedure for the basis vectors spanning the fast reaction subspace is presented. A simple example is first worked through using the conventional partial‐equilibrium and quasi‐steady approximations, and is then treated in some detail using CSP. © 1994 John Wiley & Sons, Inc."
+    },
+    {
+      "title": "Recent advances in understanding of flammability characteristics of hydrogen",
+      "url": "https://doi.org/10.1016/j.pecs.2013.10.002",
+      "authors": "Antonio L. Sánchez, Forman A. Williams",
+      "year": 2014,
+      "abstract": ""
+    },
+    {
+      "title": "Analysing the stability of premixed rich hydrogen–air flame with the use of two-step models",
+      "url": "https://doi.org/10.1016/j.combustflame.2013.01.021",
+      "authors": "Vladimir V. Gubernov, Andrei V. Kolobov, Andrei A. Polezhaev, Harvinder S. Sidhu",
+      "year": 2013,
+      "abstract": ""
+    },
+    {
+      "title": "Investigation of rich hydrogen–air deflagrations in models with detailed and reduced kinetic mechanisms",
+      "url": "https://doi.org/10.1016/j.combustflame.2016.03.017",
+      "authors": "V.V. Gubernov, A.V. Kolobov, V. Bykov, U. Maas",
+      "year": 2016,
+      "abstract": ""
+    },
+    {
+      "title": "Premixed hydrogenoxygen flames. Part I: Flame structure near the flammability limits",
+      "url": "https://doi.org/10.1016/0010-2180(93)90140-X",
+      "authors": "Longting He, Paul Clavin",
+      "year": 1993,
+      "abstract": ""
+    },
+    {
+      "title": "Asymptotic analyses of stoichiometric and lean hydrogen-air flames",
+      "url": "https://doi.org/10.1016/0010-2180(94)90108-2",
+      "authors": "K. Seshadri, N. Peters, F.A. Williams",
+      "year": 1994,
+      "abstract": ""
+    },
+    {
+      "title": "One-step reduced kinetics for lean hydrogen–air deflagration",
+      "url": "https://doi.org/10.1016/j.combustflame.2008.10.009",
+      "authors": "D. Fernández-Galisteo, A.L. Sánchez, A. Liñán, F.A. Williams",
+      "year": 2009,
+      "abstract": ""
+    },
+    {
+      "title": "Four-step and three-step systematically reduced chemistry for wide-range H2–air combustion problems",
+      "url": "https://doi.org/10.1016/j.combustflame.2012.09.014",
+      "authors": "Pierre Boivin, Antonio L. Sánchez, Forman A. Williams",
+      "year": 2013,
+      "abstract": ""
+    },
+    {
+      "title": "An explicit reduced mechanism for H 2 –air combustion",
+      "url": "https://doi.org/10.1016/j.proci.2010.05.002",
+      "authors": "P. Boivin, C. Jiménez, A.L. Sánchez, F.A. Williams",
+      "year": 2011,
+      "abstract": ""
+    },
+    {
+      "title": "Mathematically reduced reaction mechanisms applied to adiabatic flat hydrogen/air flames",
+      "url": "https://doi.org/10.1016/0010-2180(94)00108-5",
+      "authors": "R.L.G.M. Eggels, L.P.H. De Goey",
+      "year": 1995,
+      "abstract": ""
+    }
+  ]
+}

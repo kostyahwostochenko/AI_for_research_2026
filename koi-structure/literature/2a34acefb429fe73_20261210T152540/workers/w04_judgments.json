@@ -1,0 +1,86 @@
+{
+  "worker_id": "w04",
+  "judgments": [
+    {
+      "their_id": 3,
+      "my_id": 4,
+      "similar": false,
+      "confidence": 0.95,
+      "rationale": "Paper 3 bounds the change in each component when a chemical mode is omitted, while paper 4 tests each radical’s production and consumption times against local flow and accumulation times.",
+      "their_paper_title": "The CSP method for simplifying kinetics",
+      "my_paper_title": "Recent advances in understanding of flammability characteristics of hydrogen"
+    },
+    {
+      "their_id": 7,
+      "my_id": 10,
+      "similar": false,
+      "confidence": 0.87,
+      "rationale": "Paper 7 retains OH as a second dynamic radical near the lean flame limit, while paper 10 reconstructs OH algebraically in both reduced models.",
+      "their_paper_title": "Premixed hydrogen–oxygen flames. Part I: Flame structure near the flammability limits",
+      "my_paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems"
+    },
+    {
+      "their_id": 5,
+      "my_id": 4,
+      "similar": true,
+      "confidence": 0.97,
+      "rationale": "Both use coupled steady-state balances for O, OH and HO₂, with paper 5 incorporating their effect into a branching coefficient and paper 4 solving for the concentrations.",
+      "their_paper_title": "Analysing the stability of premixed rich hydrogen–air flame with the use of two-step models",
+      "my_paper_title": "Recent advances in understanding of flammability characteristics of hydrogen"
+    },
+    {
+      "their_id": 9,
+      "my_id": 4,
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both assess radical steady state by comparing transport with production and consumption, and both identify diffusion smoothing the predicted radical cutoff near lean-flame crossover.",
+      "their_paper_title": "One-step reduced kinetics for lean hydrogen–air deflagration",
+      "my_paper_title": "Recent advances in understanding of flammability characteristics of hydrogen"
+    },
+    {
+      "their_id": 2,
+      "my_id": 10,
+      "similar": false,
+      "confidence": 0.96,
+      "rationale": "Paper 2 uses computational singular perturbation to distinguish partial equilibrium from species steady state and retains atomic O, while paper 10 obtains O from its algebraic balance.",
+      "their_paper_title": "A criterion based on computational singular perturbation for the identification of quasi steady state species: A reduced mechanism for methane oxidation with NO chemistry",
+      "my_paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems"
+    },
+    {
+      "their_id": 11,
+      "my_id": 10,
+      "similar": true,
+      "confidence": 0.99,
+      "rationale": "Both explicitly solve coupled O and OH balances and retain HO₂ as a dynamic species during ignition above crossover.",
+      "their_paper_title": "An explicit reduced mechanism for H₂–air combustion",
+      "my_paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems"
+    },
+    {
+      "their_id": 6,
+      "my_id": 10,
+      "similar": false,
+      "confidence": 0.87,
+      "rationale": "Both benchmark normal flame propagation speed against detailed chemistry, but the supplied finding for paper 6 gives no radical-balance equations to match paper 10’s O and OH reconstruction.",
+      "their_paper_title": "Investigation of rich hydrogen–air deflagrations in models with detailed and reduced kinetic mechanisms",
+      "my_paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems"
+    },
+    {
+      "their_id": 8,
+      "my_id": 10,
+      "similar": false,
+      "confidence": 0.93,
+      "rationale": "Paper 8 imposes partial equilibrium on H + O₂ ⇌ OH + O in the oxidation layer, while paper 10 solves separate steady-state balances for O and OH.",
+      "their_paper_title": "Asymptotic analyses of stoichiometric and lean hydrogen-air flames",
+      "my_paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems"
+    },
+    {
+      "their_id": 12,
+      "my_id": 4,
+      "similar": true,
+      "confidence": 0.91,
+      "rationale": "Both test whether chemical relaxation is faster than local transport, with paper 12 applying the test to an eliminated mode and paper 4 applying it to individual radicals.",
+      "their_paper_title": "Mathematically reduced reaction mechanisms applied to adiabatic flat hydrogen/air flames",
+      "my_paper_title": "Recent advances in understanding of flammability characteristics of hydrogen"
+    }
+  ]
+}

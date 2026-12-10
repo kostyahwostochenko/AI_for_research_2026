@@ -1,0 +1,235 @@
+{
+  "findings": [
+    {
+      "paper_title": "Comprehensive H₂/O₂ kinetic model for high-pressure combustion",
+      "paper_url": "https://doi.org/10.1002/kin.20603",
+      "answer": "Burke et al. provide a detailed-kinetics benchmark for radical concentrations. They do not test a quasi-steady-state approximation (QSSA) or establish its temperature limits. Figure 30 compares measured and calculated H, O, and OH mole fractions across a burner-stabilized flame containing 39.7% H₂, 10.3% O₂, and 50.0% Ar (equivalence ratio φ ≈ 1.93, calculated from the composition). The manuscript gives conflicting pressures for this flame: 0.047 atm in the caption and 0.47 atm in the discussion. Figure 12b provides an independent time-resolved OH benchmark at 2590 K and 1.075 atm in 0.4% H₂, 0.4% O₂, balance Ar (φ = 0.50).",
+      "solution_summary": "Figure 30 compares the updated mechanism, its Li et al. (2004) predecessor, and measurements at matched positions. Lowering the prescribed temperature profile by 10% changed the predictions more than the tested kinetic or transport perturbations. This limits how confidently discrepancies with measurements can be attributed to radical reconstruction. The authors also identify uncertain HO₂ formation and consumption rates at high pressure and low temperature. Their approximately 15% figure concerns laminar burning velocity.",
+      "quotes": [
+        {
+          "text": "Predictions of the present model and Li et al. [12] are indistinguishable except for OH mole fraction.",
+          "why": "Identifies the one plotted species for which the two detailed mechanisms can be distinguished.",
+          "locator": "Figure 30 caption, accepted manuscript"
+        }
+      ],
+      "evidence_url": "https://burke.me.columbia.edu/sites/burke.me.columbia.edu/files/content/Burke_et_al-H2_Model_Revised_Manuscript_Submitted_7-25-11.pdf",
+      "access": "Full accepted manuscript and supplementary figures hosted by the corresponding author's group.",
+      "input_title": "Comprehensive H<sub>2</sub> /O<sub>2</sub> kinetic model for high‐pressure combustion",
+      "id": 1,
+      "worker_id": "w04"
+    },
+    {
+      "paper_title": "A criterion based on computational singular perturbation for the identification of quasi steady state species: A reduced mechanism for methane oxidation with NO chemistry",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2008.04.025",
+      "answer": "A fast chemical timescale can arise because a reversible reaction approaches partial equilibrium. Lu and Law use computational singular perturbation to distinguish that case from one in which a species can be eliminated through its own quasi-steady balance. This distinction changed the treatment of atomic O: the authors retained O as a dynamic species in their reduced methane mechanism, reversing its assignment in the earlier augmented reduced mechanism. The application establishes no temperature, equivalence-ratio or flame-region boundary for O, OH or HO₂ in H₂–air.",
+      "solution_summary": "The authors first reduce GRI-Mech 3.0 using a directed relation graph, then select quasi-steady species and solve their concentrations analytically. The introduction identifies the quasi-steady-state graph method for solving interdependent algebraic balances. The resulting methane oxidation mechanism has 19 species and 15 lumped steps. Validation covers stirred reactors, autoignition and premixed and nonpremixed flames. The abstract reports a worst-case error below 10%, and the mechanism-validation preview identifies ignition delay as the observable in Fig. 3. The accessible evidence gives no corresponding bound on reconstructed O, OH or HO₂ concentrations.",
+      "quotes": [
+        {
+          "text": "effectively excludes the PE-induced fast species from being selected as QSS",
+          "why": "States the distinction that governs selection of species for algebraic elimination.",
+          "locator": "Concluding remarks, publisher article preview"
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/S0010218008002009",
+      "access": "Publisher abstract, introduction, mechanism-validation excerpt and concluding-remarks excerpt. Full article access was unavailable.",
+      "input_title": "A criterion based on computational singular perturbation for the identification of quasi steady state species: A reduced mechanism for methane oxidation with NO chemistry",
+      "id": 2,
+      "worker_id": "w02"
+    },
+    {
+      "paper_title": "The CSP method for simplifying kinetics",
+      "paper_url": "https://doi.org/10.1002/kin.550260408",
+      "answer": "A species is a candidate for quasi-steady state when its production and destruction nearly balance. Computational singular perturbation (CSP) adds a quantitative test: after the fast transient decays, the estimated change from omitting a fast mode must fall below the specified tolerance for every affected component. A short relaxation time alone does not establish that a particular radical can be eliminated. The demonstration uses a spatially homogeneous model with generic species, so it supplies no temperature, flame-region, or equivalence-ratio limits for O, OH, or HO₂.",
+      "solution_summary": "CSP uses the kinetic Jacobian to refine a basis for a group of fast modes, retaining coupling within that group. Each exhausted mode supplies an algebraic constraint on the full chemical source vector. The radical correction adjusts concentrations to satisfy these constraints jointly. The authors estimate that, with this correction, the radical error is smaller than the uncorrected estimate by a factor of order τ_fast/τ_slow, using the slowest eliminated and fastest retained time scales. This is an asymptotic error estimate. The paper does not validate concentration errors for hydrogen-flame radicals. See authors’ draft, §§6.5–6.6, Eqs. (6.32)–(6.35), and §7.4, Eq. (7.29).",
+      "quotes": [
+        {
+          "text": "the production and destruction rates of a particular species are in approximate balance",
+          "why": "Defines the species-level balance underlying the approximation.",
+          "locator": "Authors’ draft, Appendix IV, §3, p. 108."
+        },
+        {
+          "text": "which must be satisfied component by component",
+          "why": "Specifies how to apply the error tolerance when discarding a fast mode.",
+          "locator": "Authors’ draft, Appendix IV, §7.4, p. 131, Eq. (7.29)."
+        }
+      ],
+      "evidence_url": "https://ntrs.nasa.gov/api/citations/19930010670/downloads/19930010670.pdf#page=105",
+      "access": "Publisher abstract and NASA-hosted authors’ draft. Page and equation numbers refer to the draft.",
+      "input_title": "The CSP method for simplifying kinetics",
+      "id": 3,
+      "worker_id": "w01"
+    },
+    {
+      "paper_title": "Recent advances in understanding of flammability characteristics of hydrogen",
+      "paper_url": "https://doi.org/10.1016/j.pecs.2013.10.002",
+      "answer": "Each radical's production and consumption times must both be short compared with the shortest local time for accumulation, convection, or diffusion (§3.3, Eq. 3). Above ignition crossover, O and OH satisfy this criterion when k₂f[H₂] and k₃f[H₂], respectively, greatly exceed k₁f[O₂]. The inverse ratios measure the size of the neglected terms and grow as the mixture becomes leaner. HO₂ accumulates during above-crossover ignition. Sufficiently below crossover, it reaches QSS after initial buildup, while H₂O₂ continues to accumulate (§§5.1–5.2). Representative ignition crossover temperatures are about 950 K at 1 atm and 1250 K at 20 atm. Third-body composition also affects crossover (Eq. 31).",
+      "solution_summary": "Solve the coupled OH and HO₂ balances together, then recover O algebraically. The authors report convergence within five iterations (§3.4.2, Eqs. 9, 11, 14). Near the lean limit at φ = 0.28, 1 atm, and 300 K fresh-gas temperature, radicals are confined to a thin hot layer. Diffusion smooths the abrupt crossover predicted by QSSA. The profile comparison there tests H directly (Fig. 17). In counterflow diffusion flames, imposing both O and OH balances gives about 20% error in critical ignition or extinction strain rate (§3.4).",
+      "quotes": [
+        {
+          "text": "especially as the mixture becomes leaner",
+          "why": "Qualifies the reported loss of O and OH accuracy during above-crossover ignition.",
+          "locator": "Section 3.4, discussion preceding the four-step reduction"
+        }
+      ],
+      "evidence_url": "https://www.academia.edu/8835401/Recent_advances_in_understanding_of_flammability_characteristics_of_hydrogen",
+      "access": "Full journal text available in a public copy. Title, authors, and abstract verified against the publisher.",
+      "input_title": "Recent advances in understanding of flammability characteristics of hydrogen",
+      "id": 4,
+      "worker_id": "w04"
+    },
+    {
+      "paper_title": "Analysing the stability of premixed rich hydrogen–air flame with the use of two-step models",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2013.01.021",
+      "answer": "For rich adiabatic H₂–air flames at an inlet temperature of 298 K and pressure of 1 atm, the Clavin–Liñán model incorporates the coupled O, OH, and HO₂ steady-state balances in a branching coefficient α. The reported α changes from 0.837 at φ = 5 to 0.846 at φ = 9. These are coefficient values, not radical-concentration errors. The model evolves temperature, O₂, and H. Its comparisons provide no local temperature interval, flame region, or φ threshold at which reconstruction of O, OH, or HO₂ loses accuracy.",
+      "solution_summary": "Section 2 gives α = (k₇ + k₈)/(k₆ + k₇ + k₈ + k₉[OH]/[H]). The OH-to-H concentration ratio thus enters the contribution of the HO₂ pathway to global branching. Figures 4 and 7 compare spatial profiles at φ = 5.57 (70% H₂ in the fresh mixture). For the Zeldovich–Liñán variant in Fig. 4, peak H mole fractions were 0.0079 with San Diego rates and 0.0039 with Ó Conaire et al. rates, against 0.0078 in the detailed calculation of Ern and Giovangigli (Ref. 19). This is a direct check on H, the radical retained in the model. The same figures report no reconstructed O, OH, or HO₂ profiles.",
+      "quotes": [
+        {
+          "text": "using the steady-state equations for O, OH, and HO2",
+          "why": "Identifies the three balances from which the branching coefficient was derived.",
+          "locator": "Authors’ manuscript, §2, p. 6, discussion following Eq. (1)."
+        }
+      ],
+      "evidence_url": "https://www.academia.edu/79104992/Analysing_the_stability_of_premixed_rich_hydrogen_air_flame_with_the_use_of_two_step_models",
+      "access": "Publisher abstract and author-posted manuscript. Model equations, coefficients, and profile comparisons verified in manuscript §§2–3 and Figs. 4 and 7.",
+      "input_title": "Analysing the stability of premixed rich hydrogen–air flame with the use of two-step models",
+      "id": 5,
+      "worker_id": "w01"
+    },
+    {
+      "paper_title": "Investigation of rich hydrogen–air deflagrations in models with detailed and reduced kinetic mechanisms",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2016.03.017",
+      "answer": "For freely propagating, fuel-rich hydrogen–air flames near the rich limit, the authors tested a two-step mechanism against a detailed mechanism with 9 species and 38 elementary reactions. Figure 1 compares normal flame propagation speed relative to fresh gas at 298 K and pressures of 1 and 6 atm. The accessible results give no local flame temperature, equivalence-ratio threshold, or concentration error for O, OH, or HO₂.",
+      "solution_summary": "The authors compared flame propagation and the onset of pulsating instability across pressure and equivalence ratio. They report quantitative agreement for the variable-density model and qualitative agreement for the constant-density model. These comparisons validate flame-level observables. The accessible sections provide no separate test of the coupled radical balances.",
+      "quotes": [
+        {
+          "text": "The flame speed is calculated with respect to the fresh mixture.",
+          "why": "Identifies the observable and reference frame for the comparison at 298 K.",
+          "locator": "Results, discussion of Fig. 1. The reference mechanism is specified in “Detailed models, numerics.”"
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0010218016300256",
+      "access": "Publisher abstract, introduction, and section excerpts.",
+      "input_title": "Investigation of rich hydrogen–air deflagrations in models with detailed and reduced kinetic mechanisms",
+      "id": 6,
+      "worker_id": "w03"
+    },
+    {
+      "paper_title": "Premixed hydrogen–oxygen flames. Part I: Flame structure near the flammability limits",
+      "paper_url": "https://doi.org/10.1016/0010-2180(93)90140-X",
+      "answer": "Near the rich flammability limit of adiabatic planar H₂–O₂ flames, the authors found that a two-step scheme retaining H as its only radical represented the flame. Near the lean limit, their reduced scheme required three steps and retained both H and OH. The lean result directly limits the use of an H-only scheme for flame structure. It does not give a numerical error for OH reconstructed algebraically, or establish concentration accuracy for O or HO₂ on either side.",
+      "solution_summary": "The reference was a one-dimensional flame calculation with detailed chemistry and a pseudo-stationary solver. Competition between chain branching and chain breaking involving H defined a crossover flame temperature. The corresponding critical equivalence ratios marked a change in the chemistry sustaining propagation. The abstract gives neither numerical crossover temperatures nor critical equivalence ratios. It also gives no spatially resolved radical-error comparison or named detailed mechanism.",
+      "quotes": [
+        {
+          "text": "the lean flame requires a reduced scheme of three steps involving two radicals H and OH",
+          "why": "Identifies OH as the additional radical required in the lean-limit reduction.",
+          "locator": "Published abstract, p. 391, final sentence."
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/001021809390140X",
+      "access": "Publisher abstract verified. Full text unavailable for verification.",
+      "input_title": "Premixed hydrogenoxygen flames. Part I: Flame structure near the flammability limits",
+      "id": 7,
+      "worker_id": "w01"
+    },
+    {
+      "paper_title": "Asymptotic analyses of stoichiometric and lean hydrogen-air flames",
+      "paper_url": "https://doi.org/10.1016/0010-2180(94)90108-2",
+      "answer": "For stoichiometric and lean premixed flames, the authors derived a two-step mechanism from 13 elementary reactions involving 7 species, retaining H as the sole explicit intermediate. Both overall reactions proceed at finite rates in the thin inner layer. In the thicker oxidation layer, H + O₂ ⇌ OH + O reaches partial equilibrium. This is a regional condition on one reversible reaction. It does not establish that the net production of each radical vanishes there.",
+      "solution_summary": "The analysis distinguishes an inert preheat zone, an inner reaction layer, an oxidation layer, and a uniform post-flame zone. The authors compared predicted normal flame propagation speeds with detailed numerical calculations over 0.2–64 atm and initial mixture temperatures of 300–800 K. Those temperatures describe the incoming gas. The abstract gives neither a local temperature cutoff nor species-resolved reconstruction errors for O, OH, or HO₂. It also gives no numerical lower equivalence ratio for the lean cases.",
+      "quotes": [
+        {
+          "text": "In the inner layer finite rates of both overall steps are considered",
+          "why": "Locates the finite-rate treatment that precedes the partial-equilibrium approximation in the oxidation layer.",
+          "locator": "p. 407, abstract."
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/0010218094901082/pdf?md5=be8c928882744bb7d45a621f8747b448&pid=1-s2.0-0010218094901082-main.pdf",
+      "access": "Publisher abstract. The linked record exposed the abstract rather than the article pages.",
+      "input_title": "Asymptotic analyses of stoichiometric and lean hydrogen-air flames",
+      "id": 8,
+      "worker_id": "w03"
+    },
+    {
+      "paper_title": "One-step reduced kinetics for lean hydrogen–air deflagration",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2008.10.009",
+      "answer": "The authors test each radical by comparing its transport rate with its separate chemical production and consumption rates. In planar premixed H₂–air at 1 atm and unburned temperature 300 K, transport is negligible across the controlling reaction zone for H, O, OH and HO₂ at equivalence ratio φ = 0.3. At φ = 0.5 this still holds for O, OH and HO₂, while H transport becomes appreciable (Fig. 5). The thin reactive layer lies between crossover temperature Tc and burned-gas temperature. Near Tc, diffusion smooths the abrupt cutoff that the algebraic balances predict for O, OH and H. HO₂ remains finite at crossover. The calculated lean-limit crossover is 1080 K at φ = 0.251, 1 atm and 300 K inlet, and 1380 K at φ = 0.279, 10 atm and 580 K inlet. These are condition-specific planar flame limits (§§4–5, Fig. 6).",
+      "solution_summary": "Figures 3–4 compare transported radical profiles from seven-step and detailed San Diego chemistry. At φ = 0.3 the seven-step mechanism overpredicts O, underpredicts OH and makes OH decay too rapidly downstream. It also overpredicts HO₂ at its peak and farther upstream, where depletion of H and OH makes 2HO₂ → H₂O₂ + O₂ important. These discrepancies already occur before imposing algebraic balances. Adding O + H₂O ⇌ 2OH improves O and OH profiles. Appendix A separates the closure error by solving the coupled balances (A.6)–(A.11) using temperature and major-species profiles from the eight-step calculation, then comparing reconstructed and transported radical mole fractions at φ = 0.3 (Fig. A.2). Agreement is reported graphically. The roughly 50% peak overprediction at φ = 0.35 in Fig. 2 applies specifically to H.",
+      "quotes": [
+        {
+          "text": "The corresponding transport rates of O, OH and HO2 are still negligible",
+          "why": "Identifies the three radicals that retain chemical balance at φ = 0.5.",
+          "locator": "§3, p. 988, discussion of Fig. 5"
+        },
+        {
+          "text": "a smooth corner-layer profile replaces the abrupt change",
+          "why": "Diffusion changes the local profile at crossover.",
+          "locator": "§8, p. 993, discussion of Fig. 2."
+        }
+      ],
+      "evidence_url": "https://oa.upm.es/1970/1/INVE_2008_MEM_53172.pdf",
+      "access": "Full published article in the Universidad Politécnica de Madrid repository.",
+      "input_title": "One-step reduced kinetics for lean hydrogen–air deflagration",
+      "id": 9,
+      "worker_id": "w02"
+    },
+    {
+      "paper_title": "Four-step and three-step systematically reduced chemistry for wide-range H₂–air combustion problems",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2012.09.014",
+      "answer": "The four-step model retains H, HO₂, and H₂O₂ and reconstructs O and OH. In stoichiometric H₂–air initially at 800 K and 1 atm, HO₂ participates in initial radical buildup. Only during the second induction stage can HO₂ be put in QSS while H₂O₂ is retained (Fig. 3 plots H). Above crossover, ignition instead requires retaining HO₂. Just below crossover both peroxide species can depart from QSS, favoring the four-step model (§§3–5). For premixed flames initially at 300 K, the authors attribute near-stoichiometric, lower-pressure discrepancies in laminar burning velocity mainly to O and OH QSSA (Fig. 2).",
+      "solution_summary": "Starting from 12 skeletal steps, solve the coupled O and OH balances by obtaining OH from a quadratic and substituting it into the O expression (§2, Eqs. 4–6). The hybrid three-step model selects its low-temperature rates when H production and consumption nearly balance (§4.2). Figure 5 gives direct concentration evidence against 21-step chemistry: peak radical concentrations differ by about 20% in a stoichiometric H₂–air detonation, initially at 1 atm and 300 K. The authors attribute this to O and OH QSSA and give no separate percentage for each radical. The 25–30% near-crossover discrepancy in Fig. 4 measures hybrid-model ignition delay.",
+      "quotes": [
+        {
+          "text": "Errors in peak radical concentrations in Fig. 5 are on the order of 20%",
+          "why": "Directly identifies the measured quantity and the scale of the discrepancy.",
+          "locator": "Section 5, paragraph discussing Figure 5"
+        }
+      ],
+      "evidence_url": "https://e-archivo.uc3m.es/bitstreams/f30546cb-342b-4bb7-a289-18c0d70015f5/download",
+      "access": "Full paper in the Universidad Carlos III de Madrid institutional repository.",
+      "input_title": "Four-step and three-step systematically reduced chemistry for wide-range H2–air combustion problems",
+      "id": 10,
+      "worker_id": "w04"
+    },
+    {
+      "paper_title": "An explicit reduced mechanism for H₂–air combustion",
+      "paper_url": "https://doi.org/10.1016/j.proci.2010.05.002",
+      "answer": "The three-step model solves O and OH algebraically and evolves HO₂. O and OH approach steady state in the reaction layers of established premixed and nonpremixed flames once a substantial radical pool has formed. During early chain branching above crossover, HO₂ is out of balance and imposing steady state on O and OH predicts ignition too early in lean and stoichiometric mixtures. Figure 3 tests isobaric autoignition at 1200 K/1 atm, 1500 K/10 atm and 1800 K/50 atm. The error increases toward leaner mixtures. In rich mixtures the authors derive a kinetic criterion: both k₂f[H₂] and k₃f[H₂] must greatly exceed k₁f[O₂] for O and OH to relax rapidly relative to branching. Thus composition and temperature enter through competing reaction rates (§4).",
+      "solution_summary": "The authors solve the coupled O and OH production balances explicitly (§2). For induction, they retain the coupling among H, O and OH in a linearized system and use its positive eigenvalue to correct the radical growth rate (§4, Fig. 5). Their local switch evaluates |P−C|/P for HO₂ production P and consumption C. A threshold of 0.05 distinguishes substantial imbalance and activates the correction (§5). At 1200 K and 1 atm the uncorrected model ignites a transient H₂–air mixing layer too early and too far toward the air side compared with the 21-step San Diego mechanism (Fig. 4). The 0.05 threshold measures a rate imbalance. Figures 3–5 validate induction time, ignition location and radical growth rate without giving a percentage error for individual reconstructed radical concentrations.",
+      "quotes": [
+        {
+          "text": "in the initial period of radical branching",
+          "why": "Identifies when the O and OH closures cause ignition-delay error.",
+          "locator": "Author manuscript, §4, discussion of Figs. 3–4"
+        },
+        {
+          "text": "when a sufficient radical pool has formed",
+          "why": "States the local condition under which the authors recover accurate O and OH steady-state balances.",
+          "locator": "Author manuscript, §4, discussion of the premixed and nonpremixed reaction layers"
+        }
+      ],
+      "evidence_url": "https://files01.core.ac.uk/download/pdf/29403075.pdf",
+      "access": "Full author manuscript from Universidad Carlos III de Madrid via CORE. Section and figure locators refer to that version.",
+      "input_title": "An explicit reduced mechanism for H 2 –air combustion",
+      "id": 11,
+      "worker_id": "w02"
+    },
+    {
+      "paper_title": "Mathematically reduced reaction mechanisms applied to adiabatic flat hydrogen/air flames",
+      "paper_url": "https://doi.org/10.1016/0010-2180(94)00108-5",
+      "answer": "An eliminated chemical mode must relax faster than retained chemistry, convection, and diffusion. In System II, the slowest eliminated mode relaxes more slowly than transport below 0.22 on the scaled H₂O specific-mole-number coordinate. Below 0.10 the chemical source is small. Between approximately 0.10 and 0.22 it matters, HO₂ peaks, and the one-step model underpredicts HO₂. These are positions in flame progress, not equivalence ratios or Kelvin temperatures. Near 0.80, the first two eigenvalues coincide and other radical profiles also depart from the full solution. O and OH profiles agree well for System I, which omits HO₂ and H₂O₂. See §§4.2–5, Figs. 1–3, 5, 7–8, and 10.",
+      "solution_summary": "The authors solve coupled constraints by projecting the chemical source onto fast left eigenvectors of its Jacobian and applying Newton’s method with elemental balances at fixed H₂O progress (§2, Eqs. 5–12). They compare radical profiles directly with matching full mechanisms at unit Lewis numbers and equal, constant species heat capacities. System II adds HO₂ to System I, and III adds H₂O₂. Figures 2–3 give a maximum HO₂ mole fraction of 2.4 × 10⁻⁴ as a profile scale, not an error. Figure 9 measures source sensitivity to HO₂. The authors propose retaining a second slow mode.",
+      "quotes": [
+        {
+          "text": "large deviations in HO2 mole fractions between reduced and full scheme calculations",
+          "why": "The authors identify the HO₂ discrepancy from a direct species comparison.",
+          "locator": "p. 559, abstract. Profile comparisons appear in §4.2, especially Figs. 2, 3, and 8."
+        }
+      ],
+      "evidence_url": "https://pure.tue.nl/ws/portalfiles/portal/3087857/605305.pdf",
+      "access": "Published full text in the Eindhoven University of Technology repository, pp. 559–570. Numerical findings use the article text and figure captions. No percentage error was estimated from the plotted curves.",
+      "input_title": "Mathematically reduced reaction mechanisms applied to adiabatic flat hydrogen/air flames",
+      "id": 12,
+      "worker_id": "w03"
+    }
+  ]
+}

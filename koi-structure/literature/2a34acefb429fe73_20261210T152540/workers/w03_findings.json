@@ -1,0 +1,56 @@
+{
+  "worker_id": "w03",
+  "findings": [
+    {
+      "paper_title": "Investigation of rich hydrogen–air deflagrations in models with detailed and reduced kinetic mechanisms",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2016.03.017",
+      "answer": "For freely propagating, fuel-rich hydrogen–air flames near the rich limit, the authors tested a two-step mechanism against a detailed mechanism with 9 species and 38 elementary reactions. Figure 1 compares normal flame propagation speed relative to fresh gas at 298 K and pressures of 1 and 6 atm. The accessible results give no local flame temperature, equivalence-ratio threshold, or concentration error for O, OH, or HO₂.",
+      "solution_summary": "The authors compared flame propagation and the onset of pulsating instability across pressure and equivalence ratio. They report quantitative agreement for the variable-density model and qualitative agreement for the constant-density model. These comparisons validate flame-level observables. The accessible sections provide no separate test of the coupled radical balances.",
+      "quotes": [
+        {
+          "text": "The flame speed is calculated with respect to the fresh mixture.",
+          "why": "Identifies the observable and reference frame for the comparison at 298 K.",
+          "locator": "Results, discussion of Fig. 1. The reference mechanism is specified in “Detailed models, numerics.”"
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/abs/pii/S0010218016300256",
+      "access": "Publisher abstract, introduction, and section excerpts.",
+      "input_title": "Investigation of rich hydrogen–air deflagrations in models with detailed and reduced kinetic mechanisms",
+      "id": 6
+    },
+    {
+      "paper_title": "Asymptotic analyses of stoichiometric and lean hydrogen-air flames",
+      "paper_url": "https://doi.org/10.1016/0010-2180(94)90108-2",
+      "answer": "For stoichiometric and lean premixed flames, the authors derived a two-step mechanism from 13 elementary reactions involving 7 species, retaining H as the sole explicit intermediate. Both overall reactions proceed at finite rates in the thin inner layer. In the thicker oxidation layer, H + O₂ ⇌ OH + O reaches partial equilibrium. This is a regional condition on one reversible reaction. It does not establish that the net production of each radical vanishes there.",
+      "solution_summary": "The analysis distinguishes an inert preheat zone, an inner reaction layer, an oxidation layer, and a uniform post-flame zone. The authors compared predicted normal flame propagation speeds with detailed numerical calculations over 0.2–64 atm and initial mixture temperatures of 300–800 K. Those temperatures describe the incoming gas. The abstract gives neither a local temperature cutoff nor species-resolved reconstruction errors for O, OH, or HO₂. It also gives no numerical lower equivalence ratio for the lean cases.",
+      "quotes": [
+        {
+          "text": "In the inner layer finite rates of both overall steps are considered",
+          "why": "Locates the finite-rate treatment that precedes the partial-equilibrium approximation in the oxidation layer.",
+          "locator": "p. 407, abstract."
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/0010218094901082/pdf?md5=be8c928882744bb7d45a621f8747b448&pid=1-s2.0-0010218094901082-main.pdf",
+      "access": "Publisher abstract. The linked record exposed the abstract rather than the article pages.",
+      "input_title": "Asymptotic analyses of stoichiometric and lean hydrogen-air flames",
+      "id": 8
+    },
+    {
+      "paper_title": "Mathematically reduced reaction mechanisms applied to adiabatic flat hydrogen/air flames",
+      "paper_url": "https://doi.org/10.1016/0010-2180(94)00108-5",
+      "answer": "An eliminated chemical mode must relax faster than retained chemistry, convection, and diffusion. In System II, the slowest eliminated mode relaxes more slowly than transport below 0.22 on the scaled H₂O specific-mole-number coordinate. Below 0.10 the chemical source is small. Between approximately 0.10 and 0.22 it matters, HO₂ peaks, and the one-step model underpredicts HO₂. These are positions in flame progress, not equivalence ratios or Kelvin temperatures. Near 0.80, the first two eigenvalues coincide and other radical profiles also depart from the full solution. O and OH profiles agree well for System I, which omits HO₂ and H₂O₂. See §§4.2–5, Figs. 1–3, 5, 7–8, and 10.",
+      "solution_summary": "The authors solve coupled constraints by projecting the chemical source onto fast left eigenvectors of its Jacobian and applying Newton’s method with elemental balances at fixed H₂O progress (§2, Eqs. 5–12). They compare radical profiles directly with matching full mechanisms at unit Lewis numbers and equal, constant species heat capacities. System II adds HO₂ to System I, and III adds H₂O₂. Figures 2–3 give a maximum HO₂ mole fraction of 2.4 × 10⁻⁴ as a profile scale, not an error. Figure 9 measures source sensitivity to HO₂. The authors propose retaining a second slow mode.",
+      "quotes": [
+        {
+          "text": "large deviations in HO2 mole fractions between reduced and full scheme calculations",
+          "why": "The authors identify the HO₂ discrepancy from a direct species comparison.",
+          "locator": "p. 559, abstract. Profile comparisons appear in §4.2, especially Figs. 2, 3, and 8."
+        }
+      ],
+      "evidence_url": "https://pure.tue.nl/ws/portalfiles/portal/3087857/605305.pdf",
+      "access": "Published full text in the Eindhoven University of Technology repository, pp. 559–570. Numerical findings use the article text and figure captions. No percentage error was estimated from the plotted curves.",
+      "input_title": "Mathematically reduced reaction mechanisms applied to adiabatic flat hydrogen/air flames",
+      "id": 12
+    }
+  ]
+}

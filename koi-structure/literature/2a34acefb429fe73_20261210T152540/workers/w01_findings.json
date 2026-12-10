@@ -1,0 +1,61 @@
+{
+  "worker_id": "w01",
+  "findings": [
+    {
+      "paper_title": "The CSP method for simplifying kinetics",
+      "paper_url": "https://doi.org/10.1002/kin.550260408",
+      "answer": "A species is a candidate for quasi-steady state when its production and destruction nearly balance. Computational singular perturbation (CSP) adds a quantitative test: after the fast transient decays, the estimated change from omitting a fast mode must fall below the specified tolerance for every affected component. A short relaxation time alone does not establish that a particular radical can be eliminated. The demonstration uses a spatially homogeneous model with generic species, so it supplies no temperature, flame-region, or equivalence-ratio limits for O, OH, or HO₂.",
+      "solution_summary": "CSP uses the kinetic Jacobian to refine a basis for a group of fast modes, retaining coupling within that group. Each exhausted mode supplies an algebraic constraint on the full chemical source vector. The radical correction adjusts concentrations to satisfy these constraints jointly. The authors estimate that, with this correction, the radical error is smaller than the uncorrected estimate by a factor of order τ_fast/τ_slow, using the slowest eliminated and fastest retained time scales. This is an asymptotic error estimate. The paper does not validate concentration errors for hydrogen-flame radicals. See authors’ draft, §§6.5–6.6, Eqs. (6.32)–(6.35), and §7.4, Eq. (7.29).",
+      "quotes": [
+        {
+          "text": "the production and destruction rates of a particular species are in approximate balance",
+          "why": "Defines the species-level balance underlying the approximation.",
+          "locator": "Authors’ draft, Appendix IV, §3, p. 108."
+        },
+        {
+          "text": "which must be satisfied component by component",
+          "why": "Specifies how to apply the error tolerance when discarding a fast mode.",
+          "locator": "Authors’ draft, Appendix IV, §7.4, p. 131, Eq. (7.29)."
+        }
+      ],
+      "evidence_url": "https://ntrs.nasa.gov/api/citations/19930010670/downloads/19930010670.pdf#page=105",
+      "access": "Publisher abstract and NASA-hosted authors’ draft. Page and equation numbers refer to the draft.",
+      "input_title": "The CSP method for simplifying kinetics",
+      "id": 3
+    },
+    {
+      "paper_title": "Premixed hydrogen–oxygen flames. Part I: Flame structure near the flammability limits",
+      "paper_url": "https://doi.org/10.1016/0010-2180(93)90140-X",
+      "answer": "Near the rich flammability limit of adiabatic planar H₂–O₂ flames, the authors found that a two-step scheme retaining H as its only radical represented the flame. Near the lean limit, their reduced scheme required three steps and retained both H and OH. The lean result directly limits the use of an H-only scheme for flame structure. It does not give a numerical error for OH reconstructed algebraically, or establish concentration accuracy for O or HO₂ on either side.",
+      "solution_summary": "The reference was a one-dimensional flame calculation with detailed chemistry and a pseudo-stationary solver. Competition between chain branching and chain breaking involving H defined a crossover flame temperature. The corresponding critical equivalence ratios marked a change in the chemistry sustaining propagation. The abstract gives neither numerical crossover temperatures nor critical equivalence ratios. It also gives no spatially resolved radical-error comparison or named detailed mechanism.",
+      "quotes": [
+        {
+          "text": "the lean flame requires a reduced scheme of three steps involving two radicals H and OH",
+          "why": "Identifies OH as the additional radical required in the lean-limit reduction.",
+          "locator": "Published abstract, p. 391, final sentence."
+        }
+      ],
+      "evidence_url": "https://www.sciencedirect.com/science/article/pii/001021809390140X",
+      "access": "Publisher abstract verified. Full text unavailable for verification.",
+      "input_title": "Premixed hydrogenoxygen flames. Part I: Flame structure near the flammability limits",
+      "id": 7
+    },
+    {
+      "paper_title": "Analysing the stability of premixed rich hydrogen–air flame with the use of two-step models",
+      "paper_url": "https://doi.org/10.1016/j.combustflame.2013.01.021",
+      "answer": "For rich adiabatic H₂–air flames at an inlet temperature of 298 K and pressure of 1 atm, the Clavin–Liñán model incorporates the coupled O, OH, and HO₂ steady-state balances in a branching coefficient α. The reported α changes from 0.837 at φ = 5 to 0.846 at φ = 9. These are coefficient values, not radical-concentration errors. The model evolves temperature, O₂, and H. Its comparisons provide no local temperature interval, flame region, or φ threshold at which reconstruction of O, OH, or HO₂ loses accuracy.",
+      "solution_summary": "Section 2 gives α = (k₇ + k₈)/(k₆ + k₇ + k₈ + k₉[OH]/[H]). The OH-to-H concentration ratio thus enters the contribution of the HO₂ pathway to global branching. Figures 4 and 7 compare spatial profiles at φ = 5.57 (70% H₂ in the fresh mixture). For the Zeldovich–Liñán variant in Fig. 4, peak H mole fractions were 0.0079 with San Diego rates and 0.0039 with Ó Conaire et al. rates, against 0.0078 in the detailed calculation of Ern and Giovangigli (Ref. 19). This is a direct check on H, the radical retained in the model. The same figures report no reconstructed O, OH, or HO₂ profiles.",
+      "quotes": [
+        {
+          "text": "using the steady-state equations for O, OH, and HO2",
+          "why": "Identifies the three balances from which the branching coefficient was derived.",
+          "locator": "Authors’ manuscript, §2, p. 6, discussion following Eq. (1)."
+        }
+      ],
+      "evidence_url": "https://www.academia.edu/79104992/Analysing_the_stability_of_premixed_rich_hydrogen_air_flame_with_the_use_of_two_step_models",
+      "access": "Publisher abstract and author-posted manuscript. Model equations, coefficients, and profile comparisons verified in manuscript §§2–3 and Figs. 4 and 7.",
+      "input_title": "Analysing the stability of premixed rich hydrogen–air flame with the use of two-step models",
+      "id": 5
+    }
+  ]
+}

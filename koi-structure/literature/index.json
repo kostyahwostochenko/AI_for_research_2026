@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "2a34acefb429fe73_20261210T152540",
+    "query_hash": "2a34acefb429fe73",
+    "question": "What criteria justify the quasi-steady-state approximation for the radicals O, OH, and HO₂ when reducing hydrogen combustion mechanisms? Over which temperature ranges, in which flame regions, and at which mixture compositions does this approximation lose accuracy? What methods can account for coupling among the quasi-steady-state radical balances and quantify errors in the reconstructed radical concentrations?",
+    "created_at": "2026-12-10T15:25:40Z",
+    "count": 12,
+    "status": "staged",
+    "cluster_backend": "cursor_chat",
+    "path": "literature/2a34acefb429fe73_20261210T152540",
+    "report_markdown": "literature/2a34acefb429fe73_20261210T152540/report.md"
+  }
+]

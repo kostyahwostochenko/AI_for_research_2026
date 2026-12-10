@@ -1,0 +1,50 @@
+{
+  "rounds": [
+    {
+      "round": 1,
+      "agent_id": "agent-a1ebad99135e401d8c22326a98d5a819",
+      "role": "Independent Related Work critic",
+      "independent": true,
+      "answers_question": true,
+      "score": 94,
+      "summary": "The draft justifies QSS through two conditions: radical production and consumption nearly balance, and perturbations of the coupled concentrations decay faster than transport or changes in the retained state. It identifies distinct failures at the cold flame edge, near the HO₂ peak, and during ignition, with pressure, temperature and mixture conditions for the main examples. It explains how to solve the coupled balances and how to isolate reconstruction error by comparing radical profiles at the same temperature and retained concentrations. The reported peak errors are qualified by species and case.",
+      "gaps": [],
+      "comments": [
+        {
+          "severity": "minor",
+          "issue": "The high-temperature ignition criterion uses “frequencies” without defining the quantities a reader should compare. The three temperature–pressure examples also leave their lean-mixture compositions unspecified.",
+          "fix": "Define each frequency as the local rate coefficient multiplied by the concentration of the collision partner, evaluated at the same state. Give the tested equivalence ratios if reference [7] reports them."
+        },
+        {
+          "severity": "minor",
+          "issue": "The draft cites Figure A.2 of [5] as a fixed-state reconstruction test but leaves its species-specific outcome implicit. The preceding discussion also attributes some profile discrepancies to omitted reactions, so the source of each discrepancy matters.",
+          "fix": "Add one sentence stating what the figure resolves for O, OH and HO₂ at φ = 0.30. Identify which discrepancies the comparison can attribute to QSS alone, and use qualitative descriptions where the figure supplies no numerical error."
+        }
+      ],
+      "pass": true
+    },
+    {
+      "round": 2,
+      "agent_id": "agent-9396970e1d1f43e18395001994ec84fe",
+      "role": "Independent final Related Work critic",
+      "independent": true,
+      "answers_question": true,
+      "score": 98,
+      "summary": "The review explains when O, OH and HO₂ relax fast enough for QSS, identifies where accuracy deteriorates across temperatures, flame regions and mixture compositions, and shows how to solve and test their coupled balances.",
+      "gaps": [],
+      "comments": [
+        "The revision defines all three reaction frequencies and explains why leaner mixtures weaken the timescale separation required for O and OH during ignition.",
+        "The Figure A.2 discussion identifies the eight-step reference at φ = 0.30, describes the profile agreement as qualitative, and separates QSS reconstruction error from the effects of reactions omitted in the seven-step mechanism."
+      ],
+      "pass": true
+    }
+  ],
+  "revision_notes": [
+    "Defined all three reaction frequencies at the same local state. The original Figure 3 caption confirms that φ varied at each temperature–pressure pair. Its numerical endpoints could not be verified and were omitted. [Figure 3 of reference 7](https://www.researchgate.net/figure/The-variation-with-equivalence-ratio-of-the-induction-time-in-isobaric-homogeneous_fig3_245223564)",
+    "Reported the qualitative result for each of the four radicals and distinguished fixed-state QSS discrepancies from errors introduced by omitted reactions. [Figure A.2 of reference 5](https://oa.upm.es/1970/1/INVE_2008_MEM_53172.pdf#page=11)",
+    "Defined 0.05 as the threshold on the normalized HO₂ production–loss imbalance and identified the separate comparison needed to measure concentration error. [Reference 7](https://doi.org/10.1016/j.proci.2010.05.002)",
+    "Scoped the roughly 20% peak-profile error to the stoichiometric detonation tested in reference 8."
+  ],
+  "final_score": 98,
+  "pass": true
+}
